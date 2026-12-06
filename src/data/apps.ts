@@ -57,7 +57,7 @@ export const PORTAL_APPS: PortalApp[] = [
 
 export const PROFILE = {
   name: "Yulun",
-  fullName: "Yu-Lun Chiang",
+  fullName: "Yulun",
   bio: "I'm Yulun. Being a reader and developer and delivering impacts on society.",
   avatarFile: "PhotoSticker.svg",
   homeUrl: "https://allenyummy.github.io/whoami/",
