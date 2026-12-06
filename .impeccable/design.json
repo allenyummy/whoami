@@ -1,0 +1,363 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T23:12:00Z",
+  "title": "Design System: whoami Personal App Portal",
+  "extensions": {
+    "colorMeta": {
+      "cobalt-action": {
+        "role": "primary",
+        "displayName": "Cobalt Action",
+        "canonical": "#2563eb",
+        "tonalRamp": [
+          "#172554",
+          "#1e3a8a",
+          "#1d4ed8",
+          "#2563eb",
+          "#3b82f6",
+          "#60a5fa",
+          "#bfdbfe",
+          "#eff6ff"
+        ]
+      },
+      "cobalt-deep": {
+        "role": "primary",
+        "displayName": "Cobalt Deep",
+        "canonical": "#1d4ed8",
+        "tonalRamp": [
+          "#172554",
+          "#1e3a8a",
+          "#1e40af",
+          "#1d4ed8",
+          "#2563eb",
+          "#60a5fa",
+          "#bfdbfe",
+          "#eff6ff"
+        ]
+      },
+      "cobalt-wash": {
+        "role": "primary",
+        "displayName": "Cobalt Wash",
+        "canonical": "#dbeafe",
+        "tonalRamp": [
+          "#1e3a8a",
+          "#1d4ed8",
+          "#2563eb",
+          "#3b82f6",
+          "#93c5fd",
+          "#bfdbfe",
+          "#dbeafe",
+          "#eff6ff"
+        ]
+      },
+      "mint-live-ink": {
+        "role": "secondary",
+        "displayName": "Mint Live Ink",
+        "canonical": "#047857",
+        "tonalRamp": [
+          "#022c22",
+          "#064e3b",
+          "#065f46",
+          "#047857",
+          "#059669",
+          "#34d399",
+          "#a7f3d0",
+          "#ecfdf5"
+        ]
+      },
+      "mint-live-tint": {
+        "role": "secondary",
+        "displayName": "Mint Live Tint",
+        "canonical": "#ecfdf5",
+        "tonalRamp": [
+          "#064e3b",
+          "#047857",
+          "#059669",
+          "#10b981",
+          "#6ee7b7",
+          "#a7f3d0",
+          "#d1fae5",
+          "#ecfdf5"
+        ]
+      },
+      "cool-canvas": {
+        "role": "neutral",
+        "displayName": "Cool Canvas",
+        "canonical": "#f8fafc",
+        "tonalRamp": [
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#64748b",
+          "#94a3b8",
+          "#cbd5e1",
+          "#e2e8f0",
+          "#f8fafc"
+        ]
+      },
+      "crisp-surface": {
+        "role": "neutral",
+        "displayName": "Crisp Surface",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#0f172a",
+          "#334155",
+          "#475569",
+          "#64748b",
+          "#94a3b8",
+          "#cbd5e1",
+          "#f1f5f9",
+          "#ffffff"
+        ]
+      },
+      "slate-mist": {
+        "role": "neutral",
+        "displayName": "Slate Mist",
+        "canonical": "#f1f5f9",
+        "tonalRamp": [
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#64748b",
+          "#94a3b8",
+          "#cbd5e1",
+          "#e2e8f0",
+          "#f1f5f9"
+        ]
+      },
+      "hairline-slate": {
+        "role": "neutral",
+        "displayName": "Hairline Slate",
+        "canonical": "#e2e8f0",
+        "tonalRamp": [
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#64748b",
+          "#94a3b8",
+          "#cbd5e1",
+          "#e2e8f0"
+        ]
+      },
+      "slate-border-hover": {
+        "role": "neutral",
+        "displayName": "Slate Border Hover",
+        "canonical": "#cbd5e1",
+        "tonalRamp": [
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#64748b",
+          "#94a3b8",
+          "#cbd5e1",
+          "#f1f5f9"
+        ]
+      },
+      "deep-slate-ink": {
+        "role": "neutral",
+        "displayName": "Deep Slate Ink",
+        "canonical": "#0f172a",
+        "tonalRamp": [
+          "#020617",
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#64748b",
+          "#94a3b8",
+          "#e2e8f0"
+        ]
+      },
+      "calm-slate": {
+        "role": "neutral",
+        "displayName": "Calm Slate",
+        "canonical": "#475569",
+        "tonalRamp": [
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#64748b",
+          "#94a3b8",
+          "#cbd5e1",
+          "#f1f5f9"
+        ]
+      },
+      "muted-slate": {
+        "role": "neutral",
+        "displayName": "Muted Slate",
+        "canonical": "#64748b",
+        "tonalRamp": [
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#64748b",
+          "#94a3b8",
+          "#cbd5e1",
+          "#f8fafc"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Profile name heading (Yu-Lun Chiang) in the centered header."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Application titles inside each AppCard."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Root document base size and 40ch-capped profile bio."
+      },
+      "body-sm": {
+        "displayName": "Body Small",
+        "purpose": "Concise one-line application notes inside cards."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Primary Open App CTA label and expansion card label."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Centered footer copyright line."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Category metadata tags and Live status pills."
+      }
+    },
+    "shadows": [
+      {
+        "name": "card-rest",
+        "value": "0 1px 2px rgba(15, 23, 42, 0.04), 0 1px 3px rgba(15, 23, 42, 0.03)",
+        "purpose": "Whisper-quiet grounding shadow on resting AppCard surfaces and the circular avatar ring."
+      },
+      {
+        "name": "card-hover",
+        "value": "0 8px 24px -8px rgba(15, 23, 42, 0.1), 0 2px 6px -2px rgba(15, 23, 42, 0.05)",
+        "purpose": "Diffuse lift shadow revealed on AppCard:hover alongside a -2px translateY and #cbd5e1 border."
+      }
+    ],
+    "motion": [
+      {
+        "name": "card-lift",
+        "value": "0.18s ease",
+        "purpose": "Border, shadow, and -2px vertical lift transition on AppCard hover."
+      },
+      {
+        "name": "interactive-fast",
+        "value": "0.16s ease",
+        "purpose": "Color and background-color transition on Open App buttons and social icon buttons."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "860px"
+      },
+      {
+        "name": "mobile",
+        "value": "600px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Action Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Full-width cobalt launch button at the bottom of every AppCard.",
+      "html": "<a href=\"#\" class=\"ds-open-btn\">Open App</a>",
+      "css": ".ds-open-btn { display: inline-flex; align-items: center; justify-content: center; width: 100%; min-height: 42px; padding: 10px 16px; border-radius: var(--radius-sm, 8px); background-color: var(--accent, #2563eb); color: var(--accent-text, #ffffff); font-family: var(--font-sans, \"Manrope\", sans-serif); font-size: 14px; font-weight: 700; letter-spacing: -0.01em; text-decoration: none; transition: background-color 0.16s ease; } .ds-open-btn:hover { background-color: var(--accent-hover, #1d4ed8); } .ds-open-btn:focus-visible { outline: 2px solid var(--accent, #2563eb); outline-offset: 2px; }"
+    },
+    {
+      "name": "Social Icon Button",
+      "kind": "button",
+      "refersTo": "button-social",
+      "description": "Compact monochrome icon link button used in the ProfileHeader social bar.",
+      "html": "<a href=\"#\" class=\"ds-social-btn\" aria-label=\"GitHub\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" aria-hidden=\"true\"><path fill=\"currentColor\" fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M12 2C6.475 2 2 6.475 2 12c0 4.425 2.862 8.162 6.838 9.488.5.087.687-.213.687-.475 0-.238-.012-1.025-.012-1.863-2.513.463-3.163-.612-3.363-1.175-.113-.287-.6-1.175-1.025-1.412-.35-.188-.85-.65-.013-.663.788-.012 1.35.725 1.538 1.025.9 1.513 2.337 1.088 2.912.825.088-.65.35-1.087.638-1.337-2.225-.25-4.55-1.113-4.55-4.938 0-1.087.387-1.987 1.025-2.687-.1-.25-.45-1.275.1-2.65 0 0 .837-.263 2.75 1.025a9.28 9.28 0 0 1 2.5-.338c.85 0 1.7.113 2.5.338 1.912-1.3 2.75-1.025 2.75-1.025.55 1.375.2 2.4.1 2.65.637.7 1.025 1.587 1.025 2.687 0 3.838-2.338 4.688-4.563 4.938.363.312.675.912.675 1.85 0 1.337-.012 2.412-.012 2.75 0 .262.187.575.687.475A10.013 10.013 0 0 0 22 12c0-5.525-4.475-10-10-10Z\"/></svg></a>",
+      "css": ".ds-social-btn { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: var(--radius-sm, 8px); color: var(--ink-muted, #64748b); text-decoration: none; transition: color 0.16s ease, background-color 0.16s ease; } .ds-social-btn:hover { color: var(--ink, #0f172a); background-color: var(--surface-muted, #f1f5f9); } .ds-social-btn:focus-visible { outline: 2px solid var(--accent, #2563eb); outline-offset: 2px; }"
+    },
+    {
+      "name": "Live Status Pill",
+      "kind": "chip",
+      "refersTo": "badge-live",
+      "description": "Quiet mint status badge paired inline with each application title.",
+      "html": "<span class=\"ds-live-pill\">Live</span>",
+      "css": ".ds-live-pill { display: inline-flex; align-items: center; padding: 2px 8px; border-radius: var(--radius-full, 9999px); background-color: var(--live-bg, #ecfdf5); color: var(--live-ink, #047857); font-family: var(--font-sans, \"Manrope\", sans-serif); font-size: 12px; font-weight: 700; line-height: 1.3; }"
+    },
+    {
+      "name": "App Launcher Card",
+      "kind": "card",
+      "refersTo": "card-app",
+      "description": "Primary portal card uniting a geometric app mark, category metadata, live status, note, and Open App CTA.",
+      "html": "<article class=\"ds-app-card\"><div class=\"ds-card-top\"><div class=\"ds-mark-box\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2.5\" stroke=\"currentColor\" stroke-width=\"1.75\"/><path d=\"M3 9h18M3 15h18M9 3v18M15 3v18\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-opacity=\"0.35\"/><circle cx=\"12\" cy=\"12\" r=\"4.25\" fill=\"#ffffff\" stroke=\"currentColor\" stroke-width=\"1.75\"/><path d=\"M12 10v4M10 12h4\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg></div><span class=\"ds-category-label\">Game</span></div><div class=\"ds-card-body\"><div class=\"ds-title-row\"><h2 class=\"ds-app-title\">lets-xiangqi</h2><span class=\"ds-live-pill\">Live</span></div><p class=\"ds-app-note\">Face-to-face Chinese Chess</p></div><a href=\"#\" class=\"ds-open-btn\">Open App</a></article>",
+      "css": ".ds-app-card { display: flex; flex-direction: column; justify-content: space-between; gap: 20px; max-width: 306px; padding: 24px; background-color: var(--surface, #ffffff); border: 1px solid var(--border, #e2e8f0); border-radius: var(--radius-md, 12px); box-shadow: var(--shadow-card, 0 1px 2px rgba(15, 23, 42, 0.04), 0 1px 3px rgba(15, 23, 42, 0.03)); font-family: var(--font-sans, \"Manrope\", sans-serif); transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease; } .ds-app-card:hover { border-color: var(--border-hover, #cbd5e1); box-shadow: var(--shadow-card-hover, 0 8px 24px -8px rgba(15, 23, 42, 0.1), 0 2px 6px -2px rgba(15, 23, 42, 0.05)); transform: translateY(-2px); } .ds-card-top { display: flex; align-items: center; justify-content: space-between; } .ds-mark-box { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 10px; background-color: var(--bg, #f8fafc); border: 1px solid var(--border, #e2e8f0); color: var(--ink, #0f172a); } .ds-category-label { font-size: 12px; font-weight: 600; color: var(--ink-muted, #64748b); } .ds-card-body { display: flex; flex-direction: column; gap: 6px; } .ds-title-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; } .ds-app-title { margin: 0; font-size: 19px; font-weight: 700; line-height: 1.25; letter-spacing: -0.02em; color: var(--ink, #0f172a); } .ds-live-pill { display: inline-flex; align-items: center; padding: 2px 8px; border-radius: var(--radius-full, 9999px); background-color: var(--live-bg, #ecfdf5); color: var(--live-ink, #047857); font-size: 12px; font-weight: 700; line-height: 1.3; } .ds-app-note { margin: 0; font-size: 14px; line-height: 1.5; color: var(--ink-secondary, #475569); } .ds-open-btn { display: inline-flex; align-items: center; justify-content: center; width: 100%; min-height: 42px; padding: 10px 16px; border-radius: var(--radius-sm, 8px); background-color: var(--accent, #2563eb); color: var(--accent-text, #ffffff); font-size: 14px; font-weight: 700; letter-spacing: -0.01em; text-decoration: none; transition: background-color 0.16s ease; } .ds-open-btn:hover { background-color: var(--accent-hover, #1d4ed8); } .ds-open-btn:focus-visible { outline: 2px solid var(--accent, #2563eb); outline-offset: 2px; }"
+    },
+    {
+      "name": "Expansion Placeholder Card",
+      "kind": "card",
+      "refersTo": "card-more",
+      "description": "Quiet dashed slot signaling room for future lets-* applications in the grid.",
+      "html": "<div class=\"ds-more-card\" aria-label=\"More applications coming soon\"><span>+ More apps soon</span></div>",
+      "css": ".ds-more-card { display: flex; align-items: center; justify-content: center; min-height: 196px; max-width: 306px; padding: 24px; border-radius: var(--radius-md, 12px); border: 1.5px dashed var(--border-hover, #cbd5e1); background-color: rgba(241, 245, 249, 0.55); color: var(--ink-muted, #64748b); font-family: var(--font-sans, \"Manrope\", sans-serif); font-size: 14px; font-weight: 600; }"
+    },
+    {
+      "name": "App Mark Badge",
+      "kind": "custom",
+      "refersTo": "badge-mark",
+      "description": "44px inset rounded square framing bespoke 24px geometric monochrome SVG app marks.",
+      "html": "<div class=\"ds-mark-badge\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" aria-hidden=\"true\"><path d=\"M12 21s6.5-5.2 6.5-10.5a6.5 6.5 0 1 0-13 0C5.5 15.8 12 21 12 21Z\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linejoin=\"round\"/><circle cx=\"12\" cy=\"10.5\" r=\"2.4\" stroke=\"currentColor\" stroke-width=\"1.75\"/></svg></div>",
+      "css": ".ds-mark-badge { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 10px; background-color: var(--bg, #f8fafc); border: 1px solid var(--border, #e2e8f0); color: var(--ink, #0f172a); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Category Standard",
+    "overview": "This design system executes the modern minimalist personal app portal at full craft: airy, legible, and completely free of visual gimmicks. Its job is immediate recognition and one-click launching — visitors see Yulun's identity cleanly anchored at the top, scan a balanced grid of `lets-*` web applications in plain language, and open any app without friction on desktop or mobile.\n\nThe surface language relies on disciplined contrast between a soft cool-white canvas (`#f8fafc`), crisp white cards (`#ffffff`) bordered by hairline slate strokes (`#e2e8f0`), and deep slate typography (`#0f172a`). Color is rationed strictly: a single cobalt action accent (`#2563eb`) marks the primary launch button and keyboard focus ring, while a quiet mint tint (`#ecfdf5` / `#047857`) signals live deployment status. Every other element stays neutral so the apps and their bespoke geometric marks carry the page.\n\nThis system explicitly rejects novelty chrome, retro skeuomorphism, heavy drop shadows, and decorative gradients. Clarity, generous breathing room, and tactile hover feedback replace ornament.",
+    "keyCharacteristics": [
+      "Cool-white page ground paired with crisp white hairline cards and whisper-quiet slate shadows.",
+      "Single-accent cobalt launch buttons that draw the eye straight to opening an app.",
+      "Self-hosted variable Manrope typography with tight negative tracking on headings and calm slate body copy.",
+      "Minimalist geometric SVG app marks (24px) framed inside subtle 44px rounded square badges.",
+      "Data-driven 3-column responsive grid that scales naturally from three apps to many, anchored by a quiet dashed expansion slot."
+    ],
+    "rules": [
+      {
+        "name": "The Single-Action Accent Rule",
+        "body": "Cobalt Action (`#2563eb`) is reserved exclusively for primary launch CTAs and keyboard focus rings. Never use cobalt for decorative icons, card borders, or body links.",
+        "section": "colors"
+      },
+      {
+        "name": "The Neutral-First Rule",
+        "body": "Over 90% of any viewport stays within the cool-slate neutral ramp (`#f8fafc` through `#0f172a`). Mint (`#ecfdf5` / `#047857`) appears only on compact status pills.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tight-Headings Rule",
+        "body": "Apply negative tracking (`-0.03em` on Display, `-0.02em` on Headline, `-0.01em` on Buttons) to keep Manrope's geometric bowls crisp at bold weights; never add positive tracking to body copy.",
+        "section": "typography"
+      },
+      {
+        "name": "The Whisper-Shadow Rule",
+        "body": "Tint every shadow with Deep Slate Ink (`rgba(15, 23, 42, ...)`) rather than pure black, and keep resting opacity at or below `0.04` so cards read as crisp paper sheets rather than heavy modals.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep Cobalt Action (`#2563eb`) focused strictly on primary launch buttons and `:focus-visible` outlines so every card's next action is unmistakable.",
+      "Do add new `lets-*` apps through the data array in `src/data/apps.ts` and pair each with a clean `24 × 24` monochrome geometric SVG mark (`1.75px` stroke) in `src/components/AppMark.vue`.",
+      "Do preserve `44px` minimum button height and `40px × 40px` social icon targets at `<= 600px` for comfortable mobile tapping.",
+      "Do honor `prefers-reduced-motion: reduce` by collapsing hover lifts and color transitions."
+    ],
+    "donts": [
+      "Don't introduce heavy pure-black drop shadows, decorative gradients, or saturated card backgrounds that break the cool-slate paper hierarchy.",
+      "Don't invent fake app metrics, user counts, or placeholder screenshots inside cards; keep card copy strictly factual and scannable.",
+      "Don't use external icon fonts or third-party CDN stylesheets when self-hosted `Manrope` and inline `AppMark.vue` SVGs keep the static GitHub Pages bundle fast and self-contained.",
+      "Don't replace the `1px` hairline border and `12px` corner radius on `AppCard` with sharp `0px` retro frames or thick multi-pixel outlines."
+    ]
+  }
+}
