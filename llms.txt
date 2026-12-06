@@ -1,6 +1,6 @@
-# Yulun — 訂閱制 AI 開發與個人作品集
+# Let's Studio — 訂閱制 AI 產品開發工作室
 
-> 用 AI 把你的想法變成真正上線的產品。Yulun 是台灣的獨立開發者與 AI 產品化實踐者，透過自建的 AI 設計與開發工作流，以彈性訂閱制協助創辦人與個人經營者快速打造並持續迭代 Web App 與數位工具。
+> 用 AI 把你的想法變成真正上線的產品。Let's Studio（主理人 Yulun）是台灣的訂閱制 AI 產品開發工作室，透過自建的 AI 設計與開發工作流，協助創辦人與個人經營者快速打造並持續迭代 Web App 與數位工具。
 
 - Website: https://allenyummy.github.io/whoami/
 - GitHub: https://github.com/allenyummy
