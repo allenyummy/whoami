@@ -199,7 +199,7 @@ export const PRICING_PLANS: PricingPlan[] = [
 
 export const PROFILE = {
   name: "Yulun",
-  fullName: "Yu-Lun Chiang",
+  fullName: "Yulun",
   role: "獨立開發者・AI 產品化實踐者",
   bio: "I'm Yulun. Being a reader and developer and delivering impacts on society.",
   bioZh:
