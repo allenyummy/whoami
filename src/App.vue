@@ -213,7 +213,7 @@
     <footer class="portal-footer">
       <div class="wrap footer-inner">
         <p>
-          Copyright © {{ currentYear }} {{ profile.fullName }}. All rights
+          Copyright © {{ currentYear }} {{ profile.brandName }}. All rights
           reserved.
         </p>
       </div>

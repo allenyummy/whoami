@@ -1,6 +1,6 @@
-# whoami
+# Let's Studio (`whoami`)
 
-Yulun 的個人作品集與訂閱制 AI 開發入口網站，展示已公開部署的 Web App 實作案例與合作方式。
+**Let's Studio**（由 Yulun 主理）的官方入口網站與訂閱制 AI 產品開發工作室展示頁，集中呈現已公開部署的 `lets-*` Web App 實作案例與合作方案。
 
 **線上網站：** https://allenyummy.github.io/whoami/
 

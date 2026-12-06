@@ -3,9 +3,14 @@
     <div class="header-inner">
       <a href="#top" class="brand">
         <span class="brand-avatar">
-          <img :src="avatarSrc" :alt="profile.name" width="32" height="32" />
+          <img
+            :src="avatarSrc"
+            :alt="profile.brandName"
+            width="32"
+            height="32"
+          />
         </span>
-        <span class="brand-name">{{ profile.name }}</span>
+        <span class="brand-name">{{ profile.brandName }}</span>
       </a>
 
       <nav class="header-nav" aria-label="主要導覽">
@@ -36,6 +41,7 @@ export default defineComponent({
   props: {
     profile: {
       type: Object as PropType<{
+        brandName: string;
         name: string;
         avatarFile: string;
         contactUrl: string;

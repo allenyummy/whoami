@@ -231,9 +231,10 @@ export const FAQ_ITEMS: FaqItem[] = [
 ];
 
 export const PROFILE = {
+  brandName: "Let's Studio",
   name: "Yulun",
   fullName: "Yulun",
-  role: "獨立開發者・AI 產品化實踐者",
+  role: "Let's Studio 主理人・AI 產品化實踐者",
   bio: "I'm Yulun. Being a reader and developer and delivering impacts on society.",
   bioZh:
     "熱愛閱讀與動手打造產品的開發者。透過自建的 AI 開發工作流，協助創辦人與個人經營者把想法高效率轉化為真正上線運作的數位產品。",
