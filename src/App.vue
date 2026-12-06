@@ -181,6 +181,32 @@
         </div>
       </section>
 
+      <section id="faq" class="faq-section" aria-label="常見問題">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 class="section-title">常見問題</h2>
+            <p class="section-desc">
+              關於訂閱制 AI 開發的運作方式、暫停規則與程式碼歸屬，這裡整理了最常被問到的細節。
+            </p>
+          </div>
+
+          <div class="faq-list">
+            <details
+              v-for="(item, idx) in faqItems"
+              :key="item.question"
+              class="faq-item"
+              :open="idx === 0"
+            >
+              <summary class="faq-question">
+                <span>{{ item.question }}</span>
+                <span class="faq-toggle" aria-hidden="true"></span>
+              </summary>
+              <p class="faq-answer">{{ item.answer }}</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
       <ProfileHeader :profile="profile" :links="socialLinks" />
     </main>
 
@@ -203,6 +229,7 @@ import AppCard from "./components/AppCard.vue";
 import AppMark from "./components/AppMark.vue";
 import {
   APP_CATEGORIES,
+  FAQ_ITEMS,
   PORTAL_APPS,
   PRICING_PLANS,
   PROFILE,
@@ -237,6 +264,7 @@ export default defineComponent({
       categories: APP_CATEGORIES,
       workflowSteps: WORKFLOW_STEPS,
       pricingPlans: PRICING_PLANS,
+      faqItems: FAQ_ITEMS,
       profile: PROFILE,
       socialLinks: SOCIAL_LINKS,
       selectedCategory,
@@ -713,6 +741,84 @@ export default defineComponent({
   font-size: 13.5px;
   color: var(--ink-muted);
   text-align: center;
+}
+
+/* FAQ Section */
+.faq-section {
+  padding: clamp(48px, 6vw, 84px) 0 clamp(16px, 3vw, 24px);
+}
+
+.faq-list {
+  border-top: 1px solid var(--border);
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--border);
+}
+
+.faq-question {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 0;
+  font-size: 16.5px;
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--ink);
+  cursor: pointer;
+  list-style: none;
+  transition: color 0.16s ease;
+}
+
+.faq-question::-webkit-details-marker {
+  display: none;
+}
+
+.faq-question:hover {
+  color: var(--accent-hover);
+}
+
+.faq-toggle {
+  position: relative;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.faq-toggle::before,
+.faq-toggle::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 14px;
+  height: 2px;
+  border-radius: 2px;
+  background-color: var(--ink-muted);
+  transform: translate(-50%, -50%);
+  transition: transform 0.2s var(--ease), background-color 0.16s ease;
+}
+
+.faq-toggle::after {
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+
+.faq-item[open] .faq-toggle::after {
+  transform: translate(-50%, -50%) rotate(0deg);
+}
+
+.faq-item[open] .faq-toggle::before,
+.faq-item[open] .faq-toggle::after {
+  background-color: var(--accent);
+}
+
+.faq-answer {
+  padding: 0 36px 22px 0;
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--ink-secondary);
+  max-width: 72ch;
 }
 
 /* Footer */

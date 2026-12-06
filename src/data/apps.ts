@@ -52,6 +52,11 @@ export interface PricingPlan {
   featured?: boolean;
 }
 
+export interface FaqItem {
+  question: string;
+  answer: string;
+}
+
 export const APP_CATEGORIES: AppCategory[] = [
   { id: "game", label: "遊戲互動" },
   { id: "finance", label: "理財工具" },
@@ -75,7 +80,7 @@ export const PORTAL_APPS: PortalApp[] = [
     category: "遊戲互動",
     summary:
       "不用下載 App、不用註冊帳號，把手機或平板平放桌上就能立刻面對面開局。專為雙人同桌設計的雙向視角與內建規則提示，讓新手也能輕鬆享受象棋對弈。",
-    previewImage: "previews/lets-xiangqi.png",
+    previewImage: "previews/lets-xiangqi.webp",
     highlights: [
       { lead: "雙向翻轉", detail: "紅黑雙方各自正向閱讀" },
       { lead: "即開即玩", detail: "零安裝、內建規則引導" },
@@ -93,7 +98,7 @@ export const PORTAL_APPS: PortalApp[] = [
     category: "理財工具",
     summary:
       "「兩個人的帳，記在同一本日曆上。」專為家庭設計的私人持股記帳工具，整合 Google 一鍵登入、範例家庭預覽，以及「如果當初買了 0050」時光機回測功能。",
-    previewImage: "previews/lets-stock.png",
+    previewImage: "previews/lets-stock.webp",
     highlights: [
       { lead: "家庭共帳", detail: "日曆視角一眼掌握收支與持股" },
       { lead: "0050 時光機", detail: "內建投資回測與範例體驗" },
@@ -111,7 +116,7 @@ export const PORTAL_APPS: PortalApp[] = [
     category: "運動地圖",
     summary:
       "「凡走過，必留下痕跡。」把日常散步與跑步變成街道級世界迷霧探索，以半徑 25 公尺精準刮開真實街道，隨手拍照留字，並內建住家 200 公尺自動隱私防護圈。",
-    previewImage: "previews/lets-zone.png",
+    previewImage: "previews/lets-zone.webp",
     highlights: [
       { lead: "25m 精度", detail: "街道級世界迷霧即時刮開" },
       { lead: "200m 隱私圈", detail: "住家周邊自動模糊保護" },
@@ -129,7 +134,7 @@ export const PORTAL_APPS: PortalApp[] = [
     category: "知識筆記",
     summary:
       "把優質的創業訪談、YC 課程與 Podcast 濃縮成可帶走的結構化筆記。支援關鍵字即時搜尋、中英語言、內容類型與主題標籤多維篩選，快速吸收點子驗證與團隊經驗。",
-    previewImage: "previews/startup-notes.png",
+    previewImage: "previews/startup-notes.webp",
     highlights: [
       { lead: "16 篇精選", detail: "涵蓋點子、MVP、募資與心態" },
       { lead: "多維篩選", detail: "語言、類型、主題標籤秒查" },
@@ -194,6 +199,34 @@ export const PRICING_PLANS: PricingPlan[] = [
     ctaUrl:
       "https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=chiangyulun0914@gmail.com&su=%E6%B4%BD%E8%A9%A2%E7%94%A2%E5%93%81%E8%A8%82%E9%96%B1%20Pro%EF%BC%88NT%2438%2C000%2F%E6%9C%88%EF%BC%89",
     featured: true,
+  },
+];
+
+export const FAQ_ITEMS: FaqItem[] = [
+  {
+    question: "訂閱制 AI 開發和傳統軟體外包有什麼不同？",
+    answer:
+      "傳統外包通常需要漫長的規格報價、高額頭期款，每次調整需求都要重新估價。訂閱制 AI 開發將需求拆分成 2–3 個工作天就能上線驗證的小里程碑，讓你用固定月費持續推進產品，隨市場回饋快速調整方向。",
+  },
+  {
+    question: "「無限需求排隊，同時進行 1 項任務」是什麼意思？",
+    answer:
+      "你可以把所有想做的新功能、介面優化或 Bug 修正都放進需求清單中排隊。我會依照你排定的優先順序，一次專注把 1 項任務做到可上線交付，完成後立刻接續下一項，確保品質與交付節奏穩定。",
+  },
+  {
+    question: "訂閱後如果暫時沒有新需求，可以暫停或取消嗎？",
+    answer:
+      "可以，不綁長期合約。例如你這期用了 15 天完成第一版 MVP，想先花時間推廣與收集使用者回饋，可以隨時通知暫停，剩餘的 15 天會完整保留，等你準備好下一輪迭代時再繼續使用。",
+  },
+  {
+    question: "費用是否包含網域、雲端主機或 AI API 的花費？",
+    answer:
+      "不包含。為了讓你的產品資產完全掌握在自己手上，網域、雲端主機（如 Vercel、Supabase）與 LLM API 用量都會直接綁定在你的帳號下實支實付，交付時也會附上完整原始碼。",
+  },
+  {
+    question: "我不懂技術、沒有完整的設計稿或規格書，也可以合作嗎？",
+    answer:
+      "完全可以。你只需要用文字、語音整理、手繪草圖或參考網站說明你想解決的問題，我會先協助你收斂成最小可行範圍（MVP），再直接用可操作的線上原型來對齊細節。",
   },
 ];
 

@@ -12,7 +12,7 @@
         <a href="#cases" class="nav-link">實作案例</a>
         <a href="#workflow" class="nav-link">訂閱合作</a>
         <a href="#pricing" class="nav-link">方案價格</a>
-        <a href="#about" class="nav-link">關於我</a>
+        <a href="#faq" class="nav-link">常見問題</a>
       </nav>
 
       <a

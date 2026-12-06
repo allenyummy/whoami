@@ -2,16 +2,294 @@
 <html lang="zh-Hant-TW">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" href="/favicon.ico" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Yulun — 用 AI 把想法變成上線的產品</title>
+    <title>Yulun｜訂閱制 AI 開發與個人作品集 — 用 AI 把想法變成上線的產品</title>
     <meta
       name="description"
-      content="Yulun 的個人作品集與訂閱制 AI 開發入口：展示已上線的 Web App 實作案例，協助你用 AI 工作流把想法快速變成可運行的數位產品。"
+      content="Yulun 的個人作品集與訂閱制 AI 開發入口：直接展示 lets-xiangqi、lets-stock、lets-zone、startup-notes 等已上線產品，提供 2 週 MVP 體驗衝刺（NT$18,000）與產品訂閱 Pro（NT$38,000/月），無綁約可隨時暫停。"
     />
+    <link rel="canonical" href="https://allenyummy.github.io/whoami/" />
+    <meta
+      name="robots"
+      content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+    />
+    <meta name="theme-color" content="#1a8fe3" />
+    <meta name="color-scheme" content="light" />
+
+    <!-- Open Graph -->
+    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Yulun — AI 產品化開發" />
+    <meta
+      property="og:title"
+      content="Yulun｜用 AI 把你的想法變成真正上線的產品"
+    />
+    <meta
+      property="og:description"
+      content="不靠空泛提案，直接用已上線運作的作品說話。提供 2 週 MVP 體驗衝刺與彈性月訂閱 AI 開發服務，快速交付可操作的 Web App。"
+    />
+    <meta property="og:url" content="https://allenyummy.github.io/whoami/" />
+    <meta
+      property="og:image"
+      content="https://allenyummy.github.io/whoami/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Yulun — 用 AI 把你的想法變成真正上線的產品"
+    />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Yulun｜用 AI 把你的想法變成真正上線的產品"
+    />
+    <meta
+      name="twitter:description"
+      content="不靠空泛提案，直接用已上線運作的作品說話。提供 2 週 MVP 體驗衝刺與彈性月訂閱 AI 開發服務。"
+    />
+    <meta
+      name="twitter:image"
+      content="https://allenyummy.github.io/whoami/og-image.png"
+    />
+
+    <!-- Icons & AI Discovery -->
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link
+      rel="alternate"
+      type="text/plain"
+      title="llms.txt"
+      href="https://allenyummy.github.io/whoami/llms.txt"
+    />
+
+    <!-- Structured Data (JSON-LD) for Search Engines & AI Search -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://allenyummy.github.io/whoami/#person",
+            "name": "Yulun",
+            "url": "https://allenyummy.github.io/whoami/",
+            "image": "https://allenyummy.github.io/whoami/PhotoSticker.svg",
+            "jobTitle": "獨立開發者・AI 產品化實踐者",
+            "description": "熱愛閱讀與動手打造產品的開發者，透過自建的 AI 開發工作流，協助創辦人與個人經營者把想法高效率轉化為真正上線運作的數位產品。",
+            "sameAs": [
+              "https://github.com/allenyummy",
+              "https://www.linkedin.com/in/yulun-chiang/",
+              "https://medium.com/@allenyummy"
+            ]
+          },
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://allenyummy.github.io/whoami/#service",
+            "name": "Yulun 訂閱制 AI 開發",
+            "url": "https://allenyummy.github.io/whoami/",
+            "image": "https://allenyummy.github.io/whoami/og-image.png",
+            "provider": {
+              "@id": "https://allenyummy.github.io/whoami/#person"
+            },
+            "areaServed": "TW",
+            "description": "以訂閱制提供 AI 驅動的介面設計、前後端開發與部署服務，協助創辦人與個人經營者快速驗證 MVP 並持續迭代數位產品。",
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "訂閱制 AI 開發方案",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "name": "MVP 體驗衝刺（2 週單次）",
+                  "price": "18000",
+                  "priceCurrency": "TWD",
+                  "description": "聚焦 1 個核心功能或單頁 Web App，含介面設計、前後端開發、公開部署上線與完整原始碼交付。"
+                },
+                {
+                  "@type": "Offer",
+                  "name": "產品訂閱 Pro（每月）",
+                  "price": "38000",
+                  "priceCurrency": "TWD",
+                  "description": "無限需求排隊、同時專注推進 1 項核心任務，每 2–3 個工作天交付線上進度，無長期綁約可隨時暫停或取消。"
+                }
+              ]
+            }
+          },
+          {
+            "@type": "ItemList",
+            "@id": "https://allenyummy.github.io/whoami/#portfolio",
+            "name": "Yulun 已上線作品集",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "lets-xiangqi｜面對面台灣象棋 Web App",
+                  "applicationCategory": "GameApplication",
+                  "operatingSystem": "Web",
+                  "url": "https://allenyummy.github.io/lets-xiangqi/",
+                  "description": "免下載、免註冊的雙人同桌象棋 Web App，支援雙向翻轉視角與內建規則提示。"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "lets-stock｜家庭共享持股帳本與回測日曆",
+                  "applicationCategory": "FinanceApplication",
+                  "operatingSystem": "Web",
+                  "url": "https://lets-stock.vercel.app",
+                  "description": "專為家庭設計的私人持股記帳工具，整合 Google 一鍵登入與 0050 時光機回測功能。"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "lets-zone｜世界迷霧足跡與地點回憶地圖",
+                  "applicationCategory": "HealthApplication",
+                  "operatingSystem": "Web",
+                  "url": "https://lets-zone-nine.vercel.app",
+                  "description": "街道級 25 公尺世界迷霧探索地圖，支援地點拍照留字與住家 200 公尺自動隱私圈。"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "startup-notes｜中英文創業影片與 Podcast 精華庫",
+                  "applicationCategory": "ReferenceApplication",
+                  "operatingSystem": "Web",
+                  "url": "https://allenyummy.github.io/startup-notes/",
+                  "description": "收錄 16 篇中英文創業影片與 Podcast 重點筆記，支援關鍵字搜尋與多維標籤篩選。"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://allenyummy.github.io/whoami/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "訂閱制 AI 開發和傳統軟體外包有什麼不同？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "傳統外包通常需要漫長的規格報價、高額頭期款，每次調整需求都要重新估價。訂閱制 AI 開發將需求拆分成 2–3 個工作天就能上線驗證的小里程碑，讓你用固定月費持續推進產品，隨市場回饋快速調整方向。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "「無限需求排隊，同時進行 1 項任務」是什麼意思？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "你可以把所有想做的新功能、介面優化或 Bug 修正都放進需求清單中排隊。我會依照你排定的優先順序，一次專注把 1 項任務做到可上線交付，完成後立刻接續下一項，確保品質與交付節奏穩定。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "訂閱後如果暫時沒有新需求，可以暫停或取消嗎？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "可以，不綁長期合約。例如你這期用了 15 天完成第一版 MVP，想先花時間推廣與收集使用者回饋，可以隨時通知暫停，剩餘的 15 天會完整保留，等你準備好下一輪迭代時再繼續使用。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "費用是否包含網域、雲端主機或 AI API 的花費？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "不包含。為了讓你的產品資產完全掌握在自己手上，網域、雲端主機（如 Vercel、Supabase）與 LLM API 用量都會直接綁定在你的帳號下實支實付，交付時也會附上完整原始碼。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "我不懂技術、沒有完整的設計稿或規格書，也可以合作嗎？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "完全可以。你只需要用文字、語音整理、手繪草圖或參考網站說明你想解決的問題，我會先協助你收斂成最小可行範圍（MVP），再直接用可操作的線上原型來對齊細節。"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
-    <div id="app"></div>
+    <div id="app">
+      <!-- Semantic prerendered content for non-JS search & AI crawlers; Vue mounts over #app -->
+      <main>
+        <section>
+          <h1>用 AI 把你的想法變成真正上線的產品</h1>
+          <p>
+            我不靠空泛的簡報提案，直接用已經上線運作的作品說話。以訂閱制方式把我的
+            AI 設計與開發工作流產品化——你專注在點子與商業方向，我負責把功能穩定交付到真實使用者手上。
+          </p>
+        </section>
+        <section id="cases">
+          <h2>實作案例</h2>
+          <ul>
+            <li>
+              <a href="https://allenyummy.github.io/lets-xiangqi/"
+                >lets-xiangqi｜面對面台灣象棋 Web App</a
+              >：雙向翻轉視角、免安裝即開即玩與內建規則引導。
+            </li>
+            <li>
+              <a href="https://lets-stock.vercel.app"
+                >lets-stock｜家庭共享持股帳本與回測日曆</a
+              >：Google 一鍵登入、家庭共帳日曆與 0050 時光機回測。
+            </li>
+            <li>
+              <a href="https://lets-zone-nine.vercel.app"
+                >lets-zone｜世界迷霧足跡與地點回憶地圖</a
+              >：街道級 25m 世界迷霧探索、地點拍照留字與 200m 住家隱私防護圈。
+            </li>
+            <li>
+              <a href="https://allenyummy.github.io/startup-notes/"
+                >startup-notes｜中英文創業影片與 Podcast 精華庫</a
+              >：16 篇創業筆記，支援關鍵字搜尋與多維標籤篩選。
+            </li>
+          </ul>
+        </section>
+        <section id="pricing">
+          <h2>方案與價格</h2>
+          <ul>
+            <li>
+              <strong>MVP 體驗衝刺 — NT$18,000 / 2 週（單次）</strong
+              >：聚焦 1 個核心功能或單頁 Web App，含介面設計、開發、公開部署與完整原始碼。
+            </li>
+            <li>
+              <strong>產品訂閱 Pro — NT$38,000 / 月</strong
+              >：無限需求排隊、同時進行 1 項任務、每 2–3 個工作天交付線上進度，無長期綁約可隨時暫停或取消。
+            </li>
+          </ul>
+        </section>
+        <section id="faq">
+          <h2>常見問題</h2>
+          <dl>
+            <dt>訂閱制 AI 開發和傳統軟體外包有什麼不同？</dt>
+            <dd>
+              訂閱制 AI 開發將需求拆分成 2–3 個工作天就能上線驗證的小里程碑，讓你用固定月費持續推進產品，隨市場回饋快速調整方向。
+            </dd>
+            <dt>訂閱後如果暫時沒有新需求，可以暫停或取消嗎？</dt>
+            <dd>
+              可以，不綁長期合約，暫停後剩餘天數會完整保留供下一輪迭代使用。
+            </dd>
+            <dt>費用是否包含網域、雲端主機或 AI API 的花費？</dt>
+            <dd>
+              不包含，網域、雲端主機與 AI API 用量直接綁定你的帳號實支實付，交付時附上完整原始碼。
+            </dd>
+          </dl>
+        </section>
+      </main>
+    </div>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

@@ -6,7 +6,6 @@
         :alt="app.title"
         width="1280"
         height="800"
-        loading="lazy"
         decoding="async"
       />
     </div>
