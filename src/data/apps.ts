@@ -40,7 +40,7 @@ export const PORTAL_APPS: PortalApp[] = [
   {
     id: "lets-zone",
     name: "lets-zone",
-    url: "https://lets-zone.vercel.app",
+    url: "https://lets-zone-nine.vercel.app",
     icon: "zone",
     category: "Fitness",
     note: "Street territory capture fitness app",

@@ -32,7 +32,7 @@ A unified, personal launchpad for Yulun's `lets-*` app collection rather than a 
 - Confirmed initial apps (from GitHub `allenyummy`):
   - `lets-xiangqi` — `https://allenyummy.github.io/lets-xiangqi/` (Face-to-face Chinese Chess)
   - `lets-stock` — `https://lets-stock.vercel.app` (Private family stock ledger)
-  - `lets-zone` — `https://lets-zone.vercel.app` (Street territory capture fitness app)
+  - `lets-zone` — `https://lets-zone-nine.vercel.app` (Street territory capture fitness app)
   - `startup-notes` — `https://allenyummy.github.io/startup-notes/` (YouTube 創業影片中英文筆記)
 
 ## Brand Commitments
