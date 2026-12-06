@@ -20,7 +20,7 @@
                 <span>瀏覽實作案例</span>
                 <AppMark name="arrow-right" :size="16" />
               </a>
-              <a href="#workflow" class="btn btn--ghost">了解訂閱合作</a>
+              <a href="#pricing" class="btn btn--ghost">查看方案與價格</a>
             </div>
           </div>
 
@@ -122,6 +122,65 @@
         </div>
       </section>
 
+      <section id="pricing" class="pricing-section" aria-label="方案與價格">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 class="section-title">方案與價格</h2>
+            <p class="section-desc">
+              兩種透明簡單的合作方式，不綁長約；你可以先用 2 週衝刺驗證點子，再視需求轉為彈性月訂閱。
+            </p>
+          </div>
+
+          <div class="pricing-grid">
+            <article
+              v-for="plan in pricingPlans"
+              :key="plan.id"
+              class="plan-card"
+              :class="{ 'is-featured': plan.featured }"
+            >
+              <div class="plan-card__head">
+                <div class="plan-card__title-row">
+                  <h3 class="plan-card__name">{{ plan.name }}</h3>
+                  <span v-if="plan.badge" class="plan-badge">
+                    {{ plan.badge }}
+                  </span>
+                </div>
+                <p class="plan-card__desc">{{ plan.description }}</p>
+              </div>
+
+              <div class="plan-card__price-row">
+                <strong class="plan-card__price">{{ plan.price }}</strong>
+                <span class="plan-card__period">{{ plan.period }}</span>
+              </div>
+
+              <ul class="plan-card__features">
+                <li v-for="feat in plan.features" :key="feat">
+                  <span class="feat-icon" aria-hidden="true">
+                    <AppMark name="check" :size="15" />
+                  </span>
+                  <span>{{ feat }}</span>
+                </li>
+              </ul>
+
+              <a
+                :href="plan.ctaUrl"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn plan-card__cta"
+                :class="plan.featured ? 'btn--primary' : 'btn--ghost'"
+              >
+                <span>{{ plan.ctaLabel }}</span>
+                <AppMark name="arrow-right" :size="16" />
+              </a>
+            </article>
+          </div>
+
+          <p class="pricing-note">
+            為確保交付品質，每月限收 3 組訂閱名額。網域、雲端主機與 AI API 用量皆由你的帳號實支實付。
+          </p>
+        </div>
+      </section>
+
       <ProfileHeader :profile="profile" :links="socialLinks" />
     </main>
 
@@ -145,6 +204,7 @@ import AppMark from "./components/AppMark.vue";
 import {
   APP_CATEGORIES,
   PORTAL_APPS,
+  PRICING_PLANS,
   PROFILE,
   SOCIAL_LINKS,
   WORKFLOW_STEPS,
@@ -176,6 +236,7 @@ export default defineComponent({
       apps: PORTAL_APPS,
       categories: APP_CATEGORIES,
       workflowSteps: WORKFLOW_STEPS,
+      pricingPlans: PRICING_PLANS,
       profile: PROFILE,
       socialLinks: SOCIAL_LINKS,
       selectedCategory,
@@ -528,6 +589,132 @@ export default defineComponent({
   color: var(--ink-secondary);
 }
 
+/* Pricing Section */
+.pricing-section {
+  padding: clamp(56px, 7vw, 96px) 0 clamp(16px, 3vw, 32px);
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  align-items: stretch;
+}
+
+.plan-card {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding: clamp(24px, 3vw, 34px);
+  border-radius: var(--radius-lg);
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-card);
+}
+
+.plan-card.is-featured {
+  border: 2px solid var(--accent);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.plan-card__title-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.plan-card__name {
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.plan-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: var(--radius-full);
+  background-color: var(--accent-tint);
+  color: var(--accent-hover);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.plan-card__desc {
+  margin-top: 8px;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--ink-secondary);
+}
+
+.plan-card__price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 18px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.plan-card__price {
+  font-size: clamp(28px, 3vw, 36px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+
+.plan-card__period {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.plan-card__features {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.plan-card__features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+.feat-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  margin-top: 1px;
+  border-radius: var(--radius-full);
+  background-color: var(--accent-tint);
+  color: var(--accent-hover);
+  flex-shrink: 0;
+}
+
+.plan-card__cta {
+  width: 100%;
+  margin-top: 4px;
+}
+
+.pricing-note {
+  margin-top: 22px;
+  font-size: 13.5px;
+  color: var(--ink-muted);
+  text-align: center;
+}
+
 /* Footer */
 .portal-footer {
   padding: 24px 0 36px;
@@ -553,7 +740,8 @@ export default defineComponent({
 }
 
 @media (max-width: 780px) {
-  .case-grid {
+  .case-grid,
+  .pricing-grid {
     grid-template-columns: minmax(0, 1fr);
     gap: 22px;
   }

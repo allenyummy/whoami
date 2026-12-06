@@ -189,6 +189,16 @@
       stroke-linejoin="round"
     />
 
+    <!-- UI: Check -->
+    <path
+      v-else-if="name === 'check'"
+      d="m5 12.5 4.2 4.2L19 7"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+
     <!-- Social: Gmail / Mail -->
     <g v-else-if="name === 'gmail'">
       <rect
@@ -226,7 +236,8 @@ export type MarkName =
   | "medium"
   | "gmail"
   | "arrow-up-right"
-  | "arrow-right";
+  | "arrow-right"
+  | "check";
 
 export default defineComponent({
   name: "AppMark",

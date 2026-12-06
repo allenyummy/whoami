@@ -1,52 +1,44 @@
 # whoami
 
-This template should help get you started developing with Vue 3 in Vite.
+Yulun 的個人作品集與訂閱制 AI 開發入口網站，展示已公開部署的 Web App 實作案例與合作方式。
 
-## Recommended IDE Setup
+**線上網站：** https://allenyummy.github.io/whoami/
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=johnsoncodehk.volar) (and disable Vetur) + [TypeScript Vue Plugin (Volar)](https://marketplace.visualstudio.com/items?itemName=johnsoncodehk.vscode-typescript-vue-plugin).
+## 已上線作品
 
-## Type Support for `.vue` Imports in TS
+| # | 專案名稱 | 類別 | 說明 | 線上體驗 |
+| :---: | :--- | :--- | :--- | :--- |
+| 01 | `lets-xiangqi` | 遊戲互動 | 面對面台灣象棋 Web App（雙向翻轉視角、免安裝即開即玩） | https://allenyummy.github.io/lets-xiangqi/ |
+| 02 | `lets-stock` | 理財工具 | 家庭共享持股帳本與回測日曆（Google 登入、0050 時光機） | https://lets-stock.vercel.app |
+| 03 | `lets-zone` | 運動地圖 | 世界迷霧足跡與地點回憶地圖（25m 精度、200m 住家隱私圈） | https://lets-zone-nine.vercel.app |
+| 04 | `startup-notes` | 知識筆記 | 中英文創業影片與 Podcast 精華筆記庫（多維搜尋與標籤篩選） | https://allenyummy.github.io/startup-notes/ |
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [TypeScript Vue Plugin (Volar)](https://marketplace.visualstudio.com/items?itemName=johnsoncodehk.vscode-typescript-vue-plugin) to make the TypeScript language service aware of `.vue` types.
+## 新增或更新作品
 
-If the standalone TypeScript plugin doesn't feel fast enough to you, Volar has also implemented a [Take Over Mode](https://github.com/johnsoncodehk/volar/discussions/471#discussioncomment-1361669) that is more performant. You can enable it by the following steps:
+所有作品資料、分類與合作流程皆集中管理於 [`src/data/apps.ts`](src/data/apps.ts)：
 
-1. Disable the built-in TypeScript Extension
-    1) Run `Extensions: Show Built-in Extensions` from VSCode's command palette
-    2) Find `TypeScript and JavaScript Language Features`, right click and select `Disable (Workspace)`
-2. Reload the VSCode window by running `Developer: Reload Window` from the command palette.
+1. 將新作品的 16:10 畫面截圖放到 `public/previews/<app-id>.png`。
+2. 在 [`src/data/apps.ts`](src/data/apps.ts) 的 `PORTAL_APPS` 陣列中新增一筆設定（標題、網址、類別、摘要、亮點與標籤）。
+3. 執行 `npm run build` 確認 TypeScript 型別與打包無誤，推送至 `master` 即會透過 GitHub Actions 自動部署至 GitHub Pages。
 
-## Customize configuration
+## 技術架構
 
-See [Vite Configuration Reference](https://vitejs.dev/config/).
+- **Framework:** Vue 3 + TypeScript + Vite 2 + Sass
+- **Design Docs:** [`PRODUCT.md`](PRODUCT.md)、[`DESIGN.md`](DESIGN.md)
+- **Deploy:** GitHub Pages（`.github/workflows/deploy.yaml`，base path `/whoami/`）
 
-## Project Setup
+## 本機開發
 
 ```sh
+# 安裝依賴
 npm install
-```
 
-### Compile and Hot-Reload for Development
-
-```sh
+# 啟動開發伺服器
 npm run dev
-```
 
-### Type-Check, Compile and Minify for Production
-
-```sh
+# 型別檢查與正式打包
 npm run build
-```
 
-### Run Unit Tests with [Vitest](https://vitest.dev/)
-
-```sh
-npm run test:unit
-```
-
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-npm run lint
+# 預覽正式打包結果（預設 port 5050）
+npm run preview
 ```

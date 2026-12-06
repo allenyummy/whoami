@@ -39,6 +39,19 @@ export interface WorkflowStep {
   description: string;
 }
 
+export interface PricingPlan {
+  id: string;
+  name: string;
+  badge?: string;
+  price: string;
+  period: string;
+  description: string;
+  features: string[];
+  ctaLabel: string;
+  ctaUrl: string;
+  featured?: boolean;
+}
+
 export const APP_CATEGORIES: AppCategory[] = [
   { id: "game", label: "遊戲互動" },
   { id: "finance", label: "理財工具" },
@@ -143,6 +156,44 @@ export const WORKFLOW_STEPS: WorkflowStep[] = [
     title: "訂閱制持續迭代，隨需求演進",
     description:
       "產品上線只是起點。以彈性訂閱方式持續根據真實回饋新增功能、微調體驗與維護系統，讓你用可控成本擁有隨叫隨到的產品開發力。",
+  },
+];
+
+export const PRICING_PLANS: PricingPlan[] = [
+  {
+    id: "mvp-sprint",
+    name: "MVP 體驗衝刺",
+    price: "NT$18,000",
+    period: "/ 2 週（單次）",
+    description: "適合想先驗證點子、或第一次合作想先看到實際成果的創辦人。",
+    features: [
+      "聚焦 1 個核心功能或單頁 Web App",
+      "含介面設計、前後端開發與公開部署上線",
+      "交付完整原始碼與可實際操作的線上連結",
+      "合作滿意後可直接銜接月訂閱持續迭代",
+    ],
+    ctaLabel: "預約 MVP 體驗衝刺",
+    ctaUrl:
+      "https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=chiangyulun0914@gmail.com&su=%E9%A0%90%E7%B4%84%20MVP%20%E9%AB%94%E9%A9%97%E8%A1%9D%E5%88%BA%EF%BC%882%20%E9%80%B1%20NT%2418%2C000%EF%BC%89",
+  },
+  {
+    id: "pro-subscription",
+    name: "產品訂閱 Pro",
+    badge: "推薦主力",
+    price: "NT$38,000",
+    period: "/ 月",
+    description:
+      "適合從 0 到 1 打造產品或內部工具，並依真實用戶回饋持續優化。",
+    features: [
+      "無限需求排隊，同時專注推進 1 項核心任務",
+      "每 2–3 個工作天交付可點擊測試的線上進度",
+      "涵蓋 UI 設計、前後端開發、部署與日常維運",
+      "無長期綁約，可隨時暫停保留天數或取消",
+    ],
+    ctaLabel: "洽詢產品訂閱 Pro",
+    ctaUrl:
+      "https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=chiangyulun0914@gmail.com&su=%E6%B4%BD%E8%A9%A2%E7%94%A2%E5%93%81%E8%A8%82%E9%96%B1%20Pro%EF%BC%88NT%2438%2C000%2F%E6%9C%88%EF%BC%89",
+    featured: true,
   },
 ];
 
