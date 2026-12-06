@@ -169,6 +169,26 @@
       d="M13.54 12a6.8 6.8 0 0 1-6.77 6.82A6.8 6.8 0 0 1 0 12a6.8 6.8 0 0 1 6.77-6.82A6.8 6.8 0 0 1 13.54 12Zm7.42 0c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42ZM24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12Z"
     />
 
+    <!-- UI: Arrow Up Right -->
+    <path
+      v-else-if="name === 'arrow-up-right'"
+      d="M7 17 17 7M9 7h8v8"
+      stroke="currentColor"
+      stroke-width="1.9"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+
+    <!-- UI: Arrow Right -->
+    <path
+      v-else-if="name === 'arrow-right'"
+      d="M5 12h14M13 6l6 6-6 6"
+      stroke="currentColor"
+      stroke-width="1.9"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+
     <!-- Social: Gmail / Mail -->
     <g v-else-if="name === 'gmail'">
       <rect
@@ -204,7 +224,9 @@ export type MarkName =
   | "github"
   | "linkedin"
   | "medium"
-  | "gmail";
+  | "gmail"
+  | "arrow-up-right"
+  | "arrow-right";
 
 export default defineComponent({
   name: "AppMark",

@@ -1,33 +1,62 @@
 <template>
-  <article class="app-card">
-    <div class="card-top">
-      <div class="mark-box">
-        <AppMark :name="app.icon" :size="24" />
-      </div>
-      <span class="category-label">{{ app.category }}</span>
+  <article class="ccard">
+    <div class="ccard__media">
+      <img
+        :src="previewSrc"
+        :alt="app.title"
+        width="1280"
+        height="800"
+        loading="lazy"
+        decoding="async"
+      />
     </div>
 
-    <div class="card-body">
-      <div class="title-row">
-        <h2 class="app-title">{{ app.name }}</h2>
-        <span class="live-pill">Live</span>
+    <div class="ccard__body">
+      <div class="ccard__meta">
+        <span class="ccard__idx">{{ app.index }}</span>
+        <span class="ccard__cat">{{ app.category }}</span>
+        <span class="live-badge">
+          <span class="live-dot" aria-hidden="true"></span>
+          已上線
+        </span>
       </div>
-      <p v-if="app.note" class="app-note">{{ app.note }}</p>
-    </div>
 
-    <a
-      :href="app.url"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="open-btn"
-    >
-      Open App
-    </a>
+      <h3 class="ccard__title">
+        <a
+          :href="app.url"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="ccard__link"
+        >
+          {{ app.title }}
+        </a>
+      </h3>
+
+      <p class="ccard__summary">{{ app.summary }}</p>
+
+      <ul class="ccard__highlights">
+        <li v-for="item in app.highlights" :key="item.lead">
+          <strong>{{ item.lead }}</strong>
+          <span>{{ item.detail }}</span>
+        </li>
+      </ul>
+
+      <div class="ccard__footer">
+        <ul class="tags">
+          <li v-for="tag in app.tags" :key="tag">{{ tag }}</li>
+        </ul>
+
+        <span class="launch-hint" aria-hidden="true">
+          <span>前往體驗</span>
+          <AppMark name="arrow-up-right" :size="15" />
+        </span>
+      </div>
+    </div>
   </article>
 </template>
 
 <script lang="ts">
-import { defineComponent } from "vue";
+import { defineComponent, computed } from "vue";
 import type { PropType } from "vue";
 import AppMark from "./AppMark.vue";
 import type { PortalApp } from "../data/apps";
@@ -41,116 +70,218 @@ export default defineComponent({
       required: true,
     },
   },
+  setup(props) {
+    const previewSrc = computed(
+      () => `${import.meta.env.BASE_URL}${props.app.previewImage}`
+    );
+    return { previewSrc };
+  },
 });
 </script>
 
 <style scoped>
-.app-card {
+.ccard {
+  position: relative;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: 20px;
-  padding: 24px;
   background-color: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-card);
-  transition: border-color 0.18s ease, box-shadow 0.18s ease,
-    transform 0.18s ease;
+  overflow: hidden;
+  transition: border-color 0.22s var(--ease), box-shadow 0.22s var(--ease),
+    transform 0.22s var(--ease);
 }
 
-.app-card:hover {
+.ccard:hover {
   border-color: var(--border-hover);
   box-shadow: var(--shadow-card-hover);
-  transform: translateY(-2px);
+  transform: translateY(-4px);
 }
 
-.card-top {
+.ccard__media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background-color: var(--bg-subtle);
+  border-bottom: 1px solid var(--border);
+}
+
+.ccard__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.45s var(--ease);
+}
+
+.ccard:hover .ccard__media img {
+  transform: scale(1.03);
+}
+
+.ccard__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 22px 24px 24px;
+  gap: 14px;
+}
+
+.ccard__meta {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-}
-
-.mark-box {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 44px;
-  height: 44px;
-  border-radius: 10px;
-  background-color: var(--bg);
-  border: 1px solid var(--border);
-  color: var(--ink);
-}
-
-.category-label {
-  font-size: 12px;
-  font-weight: 600;
+  gap: 10px;
+  font-size: 13px;
   color: var(--ink-muted);
 }
 
-.card-body {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.title-row {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  flex-wrap: wrap;
-}
-
-.app-title {
-  font-size: 19px;
+.ccard__idx {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
   font-weight: 700;
-  line-height: 1.25;
-  letter-spacing: -0.02em;
-  color: var(--ink);
+  color: var(--accent);
 }
 
-.live-pill {
+.ccard__cat {
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
+.live-badge {
+  margin-left: auto;
   display: inline-flex;
   align-items: center;
-  padding: 2px 8px;
+  gap: 6px;
+  padding: 3px 9px;
   border-radius: var(--radius-full);
   background-color: var(--live-bg);
   color: var(--live-ink);
   font-size: 12px;
   font-weight: 700;
-  line-height: 1.3;
+  line-height: 1.2;
 }
 
-.app-note {
-  font-size: 14px;
-  line-height: 1.5;
+.live-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: var(--radius-full);
+  background-color: var(--live-dot);
+}
+
+.ccard__title {
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+.ccard__link {
+  color: inherit;
+  transition: color 0.16s ease;
+}
+
+.ccard__link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.ccard:hover .ccard__link {
+  color: var(--accent-hover);
+}
+
+.ccard__summary {
+  font-size: 14.5px;
+  line-height: 1.68;
   color: var(--ink-secondary);
 }
 
-.open-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  min-height: 42px;
-  padding: 10px 16px;
-  border-radius: var(--radius-sm);
-  background-color: var(--accent);
-  color: var(--accent-text);
-  font-size: 14px;
-  font-weight: 700;
-  letter-spacing: -0.01em;
-  transition: background-color 0.16s ease;
+.ccard__highlights {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 14px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  margin-top: auto;
 }
 
-.open-btn:hover {
-  background-color: var(--accent-hover);
+.ccard__highlights li {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ccard__highlights strong {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+.ccard__highlights span {
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--ink-muted);
+}
+
+.ccard__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tags li {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  padding: 6px 10px;
+  border-radius: var(--radius-full);
+  background-color: var(--surface-muted);
+  color: var(--ink-secondary);
+}
+
+.launch-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--accent-hover);
+  white-space: nowrap;
+}
+
+.launch-hint :deep(svg) {
+  transition: transform 0.2s var(--ease);
+}
+
+.ccard:hover .launch-hint :deep(svg) {
+  transform: translate(2px, -2px);
 }
 
 @media (max-width: 600px) {
-  .open-btn {
-    min-height: 44px;
+  .ccard__body {
+    padding: 18px 18px 20px;
+  }
+
+  .ccard__title {
+    font-size: 18px;
+  }
+
+  .ccard__highlights {
+    grid-template-columns: 1fr;
+    gap: 10px;
   }
 }
 </style>

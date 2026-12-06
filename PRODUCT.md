@@ -8,16 +8,16 @@ web
 
 ## Users
 
-- Primary: Yulun (the creator, `allenyummy`) using the page as a personal app portal / launchpad, plus visitors (friends, family, or peers) exploring and launching the `lets-*` apps.
-- Note: Exact primary-vs-secondary audience split was left open; treat both daily personal launching and approachable visitor discovery as valid uses.
+- Primary: Prospective subscription clients (founders, solo operators, small teams) evaluating Yulun's productized AI design-and-development workflow through real, live deployed web applications.
+- Secondary: Visitors, peers, and Yulun (`allenyummy`) exploring and launching the live portfolio applications directly.
 
 ## Product Purpose
 
-Transform the existing minimalist `whoami` personal card into a personal app portal (`https://allenyummy.github.io/whoami/`) that serves as the central entry point to Yulun's growing family of `lets-*` web applications — starting with `lets-xiangqi`, `lets-stock`, and `lets-zone`, with room to add future apps cleanly.
+Serve as Yulun's high-conversion personal portfolio and productized-AI entry portal (`https://allenyummy.github.io/whoami/`), proving execution quality through live, clickable web applications (`lets-xiangqi`, `lets-stock`, `lets-zone`, `startup-notes`, and future releases) and converting interested visitors into subscription-based AI development inquiries.
 
 ## Positioning
 
-A unified, personal launchpad for Yulun's `lets-*` app collection rather than a generic resume or agency portfolio: the apps themselves are the hero, while Yulun's identity and social links remain present in a supporting role.
+A Traditional Chinese editorial product showcase inspired by `anbon.tw/cases/`: instead of empty agency claims or a bare link list, real deployed applications with live screenshots, problem-solving narratives, and direct interactive access prove Yulun's ability to turn ideas into shipped software via AI workflows.
 
 ## Operating Context
 

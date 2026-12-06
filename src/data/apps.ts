@@ -1,13 +1,30 @@
 export type AppIconId = "xiangqi" | "stock" | "zone" | "notes" | "default";
 
+export type AppCategoryId = "game" | "finance" | "fitness" | "notes";
+
+export interface AppCategory {
+  id: AppCategoryId;
+  label: string;
+}
+
+export interface AppHighlight {
+  lead: string;
+  detail: string;
+}
+
 export interface PortalApp {
   id: string;
+  index: string;
   name: string;
+  title: string;
   url: string;
   icon: AppIconId;
+  categoryId: AppCategoryId;
   category: string;
-  /** Optional short description shown in List View or tooltip */
-  note?: string;
+  summary: string;
+  previewImage: string;
+  highlights: AppHighlight[];
+  tags: string[];
 }
 
 export interface SocialLink {
@@ -16,51 +33,130 @@ export interface SocialLink {
   url: string;
 }
 
+export interface WorkflowStep {
+  step: string;
+  title: string;
+  description: string;
+}
+
+export const APP_CATEGORIES: AppCategory[] = [
+  { id: "game", label: "遊戲互動" },
+  { id: "finance", label: "理財工具" },
+  { id: "fitness", label: "運動地圖" },
+  { id: "notes", label: "知識筆記" },
+];
+
 /**
- * Add or edit your lets-* applications here.
- * Update each `url` to the live deployment URL (custom domain or GitHub Pages).
+ * Add or edit your live applications here.
+ * Update each `url` and `previewImage` (placed under `public/previews/`).
  */
 export const PORTAL_APPS: PortalApp[] = [
   {
     id: "lets-xiangqi",
+    index: "01",
     name: "lets-xiangqi",
+    title: "lets-xiangqi｜面對面台灣象棋 Web App",
     url: "https://allenyummy.github.io/lets-xiangqi/",
     icon: "xiangqi",
-    category: "Game",
-    note: "Face-to-face Chinese Chess",
+    categoryId: "game",
+    category: "遊戲互動",
+    summary:
+      "不用下載 App、不用註冊帳號，把手機或平板平放桌上就能立刻面對面開局。專為雙人同桌設計的雙向視角與內建規則提示，讓新手也能輕鬆享受象棋對弈。",
+    previewImage: "previews/lets-xiangqi.png",
+    highlights: [
+      { lead: "雙向翻轉", detail: "紅黑雙方各自正向閱讀" },
+      { lead: "即開即玩", detail: "零安裝、內建規則引導" },
+    ],
+    tags: ["Web App", "互動介面", "跨裝置"],
   },
   {
     id: "lets-stock",
+    index: "02",
     name: "lets-stock",
+    title: "lets-stock｜家庭共享持股帳本與回測日曆",
     url: "https://lets-stock.vercel.app",
     icon: "stock",
-    category: "Finance",
-    note: "Private family stock ledger",
+    categoryId: "finance",
+    category: "理財工具",
+    summary:
+      "「兩個人的帳，記在同一本日曆上。」專為家庭設計的私人持股記帳工具，整合 Google 一鍵登入、範例家庭預覽，以及「如果當初買了 0050」時光機回測功能。",
+    previewImage: "previews/lets-stock.png",
+    highlights: [
+      { lead: "家庭共帳", detail: "日曆視角一眼掌握收支與持股" },
+      { lead: "0050 時光機", detail: "內建投資回測與範例體驗" },
+    ],
+    tags: ["全端開發", "Google OAuth", "資料視覺化"],
   },
   {
     id: "lets-zone",
+    index: "03",
     name: "lets-zone",
+    title: "lets-zone｜世界迷霧足跡與地點回憶地圖",
     url: "https://lets-zone-nine.vercel.app",
     icon: "zone",
-    category: "Fitness",
-    note: "Street territory capture fitness app",
+    categoryId: "fitness",
+    category: "運動地圖",
+    summary:
+      "「凡走過，必留下痕跡。」把日常散步與跑步變成街道級世界迷霧探索，以半徑 25 公尺精準刮開真實街道，隨手拍照留字，並內建住家 200 公尺自動隱私防護圈。",
+    previewImage: "previews/lets-zone.png",
+    highlights: [
+      { lead: "25m 精度", detail: "街道級世界迷霧即時刮開" },
+      { lead: "200m 隱私圈", detail: "住家周邊自動模糊保護" },
+    ],
+    tags: ["地圖應用", "GPS 定位", "雲端同步"],
   },
   {
     id: "startup-notes",
+    index: "04",
     name: "startup-notes",
+    title: "startup-notes｜中英文創業影片與 Podcast 精華庫",
     url: "https://allenyummy.github.io/startup-notes/",
     icon: "notes",
-    category: "Notes",
-    note: "YouTube 創業影片中英文筆記",
+    categoryId: "notes",
+    category: "知識筆記",
+    summary:
+      "把優質的創業訪談、YC 課程與 Podcast 濃縮成可帶走的結構化筆記。支援關鍵字即時搜尋、中英語言、內容類型與主題標籤多維篩選，快速吸收點子驗證與團隊經驗。",
+    previewImage: "previews/startup-notes.png",
+    highlights: [
+      { lead: "16 篇精選", detail: "涵蓋點子、MVP、募資與心態" },
+      { lead: "多維篩選", detail: "語言、類型、主題標籤秒查" },
+    ],
+    tags: ["知識管理", "靜態網站", "搜尋篩選"],
+  },
+];
+
+export const WORKFLOW_STEPS: WorkflowStep[] = [
+  {
+    step: "01",
+    title: "釐清痛點與最小可行範圍",
+    description:
+      "你不需要寫出完整的規格書。只要分享想解決的問題、草圖或參考案例，我會先幫你收斂成清晰的功能結構與優先順序。",
+  },
+  {
+    step: "02",
+    title: "AI 驅動快速實作與真實部署",
+    description:
+      "透過我持續打磨的 AI 設計與開發工作流，將介面設計、前後端邏輯到雲端部署串成高效率產線，每個階段都交付可直接點擊測試的線上版本。",
+  },
+  {
+    step: "03",
+    title: "訂閱制持續迭代，隨需求演進",
+    description:
+      "產品上線只是起點。以彈性訂閱方式持續根據真實回饋新增功能、微調體驗與維護系統，讓你用可控成本擁有隨叫隨到的產品開發力。",
   },
 ];
 
 export const PROFILE = {
   name: "Yulun",
-  fullName: "Yulun",
+  fullName: "Yu-Lun Chiang",
+  role: "獨立開發者・AI 產品化實踐者",
   bio: "I'm Yulun. Being a reader and developer and delivering impacts on society.",
+  bioZh:
+    "熱愛閱讀與動手打造產品的開發者。透過自建的 AI 開發工作流，協助創辦人與個人經營者把想法高效率轉化為真正上線運作的數位產品。",
   avatarFile: "PhotoSticker.svg",
   homeUrl: "https://allenyummy.github.io/whoami/",
+  contactUrl:
+    "https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=chiangyulun0914@gmail.com&su=%E8%A8%82%E9%96%B1%E5%88%B6%20AI%20%E9%96%8B%E7%99%BC%E5%90%88%E4%BD%9C%E6%B4%BD%E8%A9%A2",
 };
 
 export const SOCIAL_LINKS: SocialLink[] = [

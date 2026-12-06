@@ -1,22 +1,26 @@
 ---
-version: 1
+version: 2
 slug: "src-app-vue"
 primary_target: "src/App.vue"
-related_targets: []
+related_targets:
+  - "src/components/SiteHeader.vue"
+  - "src/components/AppCard.vue"
+  - "src/components/ProfileHeader.vue"
+  - "src/data/apps.ts"
 ---
 
-# Surface Brief: whoami Personal App Portal (`src/App.vue`)
+# Surface Brief: whoami Productized AI Portfolio (`src/App.vue`)
 
-- **Scope:** Root portal page (`https://allenyummy.github.io/whoami/`)
-- **Visitor Mode:** Experience
-- **Audience & Job:** Yulun (`allenyummy`) and visitors (friends, family, peers) landing to immediately see and launch Yulun's `lets-*` web apps (`lets-xiangqi`, `lets-stock`, `lets-zone`, and future additions), with Yulun's bio and social links supporting cleanly at the top.
-- **Critique Reference Comp:** `.impeccable/mocks/decision/canon.png` (user explicitly switched from One-Bit Desktop to The Category Standard via localhost style gallery).
+- **Scope:** Root portfolio & subscription-AI entry page (`https://allenyummy.github.io/whoami/`)
+- **Visitor Mode:** Persuade
+- **Audience & Job:** Prospective subscription clients evaluating Yulun's productized AI execution model, plus visitors exploring and launching live shipped apps (`lets-xiangqi`, `lets-stock`, `lets-zone`, `startup-notes`).
+- **Reference Benchmark:** `https://anbon.tw/cases/` (clear editorial proof-first case showcase with category filtering and real visual previews).
 
 ## Direction contract
 
-- **THESIS:** Execute the modern minimalist personal portal canon at full craft — airy, legible, zero gimmick, instant scanning and one-click launching on both desktop and mobile.
-- **OWN-WORLD:** Soft cool-white page ground (`#F8FAFC`), crisp `#FFFFFF` cards with 1px `#E2E8F0` hairlines, deep slate ink (`#0F172A`), calm secondary copy (`#475569`), cobalt primary action (`#2563EB`), subtle mint live indicator (`#ECFDF5` / `#047857`), self-hosted `Manrope` typography, and bespoke minimalist geometric SVG app marks.
-- **STORY:** Visitors immediately recognize Yulun at the top with his avatar, bio, and 4 social links, scan the 3-column grid of `lets-xiangqi`, `lets-stock`, and `lets-zone` with plain descriptions, and open any app with a single tap on a crisp blue `Open App` button.
-- **FIRST VIEWPORT:** Centered compact profile header (circular `PhotoSticker.svg`, `Yu-Lun Chiang`, bio, and 4 monochrome social icon links) above a centered 3-column card grid for `lets-xiangqi`, `lets-stock`, and `lets-zone` plus a quiet dashed `+ More apps soon` expansion card, anchored by a hairline copyright footer.
-- **FORM:** Category standard (`canon`, user-selected from localhost gallery); `seed:75d1f97ba6b9e5e2`.
-- **FINISH:** unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance.
+- **THESIS:** Prove productized AI execution with real, clickable shipped products rather than abstract claims, converting curious visitors into subscription inquiries.
+- **OWN-WORLD:** Crisp white canvas (`#FFFFFF`) alternating with cool `#F5F7FA` bands, deep navy-slate ink (`#0E1726`), azure primary action (`#1A8FE3` / `#0B6FC4`), subtle cyan ambient glow (`#22C3E6`) behind the hero directory panel, self-hosted `Manrope` + Traditional Chinese sans stack, and real 16:10 live app screenshots.
+- **STORY:** Visitors immediately grasp Yulun's productized-AI value proposition and see 4 live deployed apps above the fold, filter and click directly into real working products via screenshot-led cards, understand the 3-step subscription collaboration flow, and reach out via Gmail or social links.
+- **FIRST VIEWPORT:** Sticky translucent nav bar above a 2-column hero: bold Traditional Chinese headline + concise subscription-AI pitch + primary/ghost pill CTAs on the left, and an elevated 4-app live directory panel with soft sky glow on the right.
+- **FORM:** Editorial Proof-First Showcase (user-referenced `anbon.tw/cases/`).
+- **FINISH:** Built, verified via `npm run build` and desktop/mobile headless Chrome renders (`.impeccable/review/desktop.png`, `.impeccable/review/mobile.png`), and documented in `PRODUCT.md` and `DESIGN.md`.
