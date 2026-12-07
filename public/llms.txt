@@ -25,6 +25,7 @@
 - [lets-stock｜家庭共享持股帳本與回測日曆](https://lets-stock.vercel.app): 「兩個人的帳，記在同一本日曆上。」整合 Google 一鍵登入、家庭共享日曆與「如果當初買了 0050」時光機回測。
 - [lets-zone｜世界迷霧足跡與地點回憶地圖](https://lets-zone-nine.vercel.app): 「凡走過，必留下痕跡。」街道級 25 公尺世界迷霧刮開、地點拍照留字回憶，並內建住家 200 公尺自動隱私保護圈。
 - [startup-notes｜中英文創業影片與 Podcast 精華庫](https://allenyummy.github.io/startup-notes/): 收錄 16 篇中英文創業訪談與 Podcast 重點筆記，支援關鍵字搜尋、語言、類型與主題標籤多維篩選。
+- **lets-order｜社區吧檯三端點餐與點數系統（即將上線）**: 專為社區打造的現代化三端系統（Next.js 16 + Supabase），整合住戶即時點餐與動態出餐預估、餐廳 KDS 三欄接單看板，以及物業月結點數對帳後台。
 
 ## 常見問題
 

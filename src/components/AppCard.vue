@@ -1,12 +1,11 @@
 <template>
-  <article class="ccard">
+  <article class="ccard" :class="{ 'is-upcoming': isComingSoon }">
     <div class="ccard__media">
       <img
         :src="previewSrc"
         :alt="app.title"
         width="1280"
         height="800"
-        decoding="async"
       />
     </div>
 
@@ -14,14 +13,18 @@
       <div class="ccard__meta">
         <span class="ccard__idx">{{ app.index }}</span>
         <span class="ccard__cat">{{ app.category }}</span>
-        <span class="live-badge">
+        <span
+          class="live-badge"
+          :class="{ 'live-badge--soon': isComingSoon }"
+        >
           <span class="live-dot" aria-hidden="true"></span>
-          已上線
+          {{ isComingSoon ? "即將上線" : "已上線" }}
         </span>
       </div>
 
       <h3 class="ccard__title">
         <a
+          v-if="app.url"
           :href="app.url"
           target="_blank"
           rel="noopener noreferrer"
@@ -29,6 +32,7 @@
         >
           {{ app.title }}
         </a>
+        <span v-else>{{ app.title }}</span>
       </h3>
 
       <p class="ccard__summary">{{ app.summary }}</p>
@@ -45,9 +49,12 @@
           <li v-for="tag in app.tags" :key="tag">{{ tag }}</li>
         </ul>
 
-        <span class="launch-hint" aria-hidden="true">
+        <span v-if="app.url" class="launch-hint" aria-hidden="true">
           <span>前往體驗</span>
           <AppMark name="arrow-up-right" :size="15" />
+        </span>
+        <span v-else class="launch-hint launch-hint--soon">
+          開發中・敬請期待
         </span>
       </div>
     </div>
@@ -73,7 +80,8 @@ export default defineComponent({
     const previewSrc = computed(
       () => `${import.meta.env.BASE_URL}${props.app.previewImage}`
     );
-    return { previewSrc };
+    const isComingSoon = computed(() => props.app.status === "coming-soon");
+    return { previewSrc, isComingSoon };
   },
 });
 </script>
@@ -158,6 +166,15 @@ export default defineComponent({
   font-size: 12px;
   font-weight: 700;
   line-height: 1.2;
+}
+
+.live-badge--soon {
+  background-color: #fffbeb;
+  color: #b45309;
+}
+
+.live-badge--soon .live-dot {
+  background-color: #f59e0b;
 }
 
 .live-dot {
@@ -261,11 +278,29 @@ export default defineComponent({
   white-space: nowrap;
 }
 
+.launch-hint--soon {
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+
+.ccard.is-upcoming:hover {
+  transform: translateY(-2px);
+}
+
 .launch-hint :deep(svg) {
   transition: transform 0.2s var(--ease);
 }
 
-.ccard:hover .launch-hint :deep(svg) {
+.ccard:hover .launch-hint--soon {
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+
+.ccard.is-upcoming:hover {
+  transform: translateY(-2px);
+}
+
+.launch-hint :deep(svg) {
   transform: translate(2px, -2px);
 }
 

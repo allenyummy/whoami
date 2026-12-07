@@ -12,6 +12,7 @@
 | 02 | `lets-stock` | 理財工具 | 家庭共享持股帳本與回測日曆（Google 登入、0050 時光機） | https://lets-stock.vercel.app |
 | 03 | `lets-zone` | 運動地圖 | 世界迷霧足跡與地點回憶地圖（25m 精度、200m 住家隱私圈） | https://lets-zone-nine.vercel.app |
 | 04 | `startup-notes` | 知識筆記 | 中英文創業影片與 Podcast 精華筆記庫（多維搜尋與標籤篩選） | https://allenyummy.github.io/startup-notes/ |
+| 05 | `lets-order` | 商務系統 | 社區吧檯三端點餐與點數管理系統（住戶點餐、餐廳 KDS、物業後台） | 即將上線 |
 
 ## 新增或更新作品
 

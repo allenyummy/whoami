@@ -28,15 +28,15 @@
             <div class="pv">
               <span class="pv__glow" aria-hidden="true"></span>
               <div class="pv__head">
-                <span class="pv__title">公開上線作品目錄</span>
-                <span class="pv__count">{{ apps.length }} 個已部署</span>
+                <span class="pv__title">實作作品目錄</span>
+                <span class="pv__count">{{ apps.length }} 個作品</span>
               </div>
               <ol class="pv__list">
                 <li v-for="app in apps" :key="app.id">
                   <a
-                    :href="app.url"
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    :href="app.url || '#cases'"
+                    :target="app.url ? '_blank' : undefined"
+                    :rel="app.url ? 'noopener noreferrer' : undefined"
                     class="pv__row"
                   >
                     <span class="pv__no">{{ app.index }}</span>
@@ -44,7 +44,13 @@
                       <strong>{{ app.name }}</strong>
                       <small>{{ app.category }}</small>
                     </span>
-                    <span class="pv__go" aria-hidden="true">
+                    <span
+                      v-if="app.status === 'coming-soon'"
+                      class="pv__soon"
+                    >
+                      即將上線
+                    </span>
+                    <span v-else class="pv__go" aria-hidden="true">
                       <AppMark name="arrow-up-right" :size="15" />
                     </span>
                   </a>
@@ -89,12 +95,28 @@
             </div>
 
             <p class="filters__count" aria-live="polite">
-              <span>{{ filteredApps.length }}</span> 個線上作品
+              <span>{{ filteredApps.length }}</span> 個作品
             </p>
           </div>
 
           <div class="case-grid">
             <AppCard v-for="app in filteredApps" :key="app.id" :app="app" />
+
+            <a
+              v-if="selectedCategory === 'all'"
+              href="#pricing"
+              class="next-card"
+            >
+              <span class="next-card__idx">NEXT</span>
+              <h3 class="next-card__title">下一個上線作品，可能是你的想法</h3>
+              <p class="next-card__desc">
+                有想驗證的 MVP、內部工具或客製 Web App？看看訂閱方案，2 週就能看到實際成果。
+              </p>
+              <span class="next-card__cta">
+                <span>查看方案與價格</span>
+                <AppMark name="arrow-right" :size="15" />
+              </span>
+            </a>
           </div>
         </div>
       </section>
@@ -485,6 +507,16 @@ export default defineComponent({
   transition: color 0.16s ease, transform 0.18s var(--ease);
 }
 
+.pv__soon {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #b45309;
+  background-color: #fffbeb;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+}
+
 .pv__row:hover .pv__go {
   color: var(--accent-hover);
   transform: translate(2px, -2px);
@@ -571,6 +603,58 @@ export default defineComponent({
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 28px;
+}
+
+.next-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 36px 32px;
+  border-radius: var(--radius-md);
+  border: 1.5px dashed var(--border-hover);
+  background-color: var(--bg-subtle);
+  transition: border-color 0.2s var(--ease), background-color 0.2s var(--ease),
+    transform 0.2s var(--ease);
+}
+
+.next-card:hover {
+  border-color: var(--accent);
+  background-color: var(--accent-tint);
+  transform: translateY(-2px);
+}
+
+.next-card__idx {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--accent-hover);
+}
+
+.next-card__title {
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.35;
+  color: var(--ink);
+}
+
+.next-card__desc {
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: var(--ink-secondary);
+  max-width: 38ch;
+}
+
+.next-card__cta {
+  margin-top: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--accent-hover);
 }
 
 /* Workflow Section */

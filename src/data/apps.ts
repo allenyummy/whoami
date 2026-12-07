@@ -1,6 +1,12 @@
-export type AppIconId = "xiangqi" | "stock" | "zone" | "notes" | "default";
+export type AppIconId =
+  | "xiangqi"
+  | "stock"
+  | "zone"
+  | "notes"
+  | "order"
+  | "default";
 
-export type AppCategoryId = "game" | "finance" | "fitness" | "notes";
+export type AppCategoryId = "game" | "finance" | "fitness" | "notes" | "business";
 
 export interface AppCategory {
   id: AppCategoryId;
@@ -17,7 +23,8 @@ export interface PortalApp {
   index: string;
   name: string;
   title: string;
-  url: string;
+  url?: string;
+  status?: "live" | "coming-soon";
   icon: AppIconId;
   categoryId: AppCategoryId;
   category: string;
@@ -58,6 +65,7 @@ export interface FaqItem {
 }
 
 export const APP_CATEGORIES: AppCategory[] = [
+  { id: "business", label: "商務系統" },
   { id: "game", label: "遊戲互動" },
   { id: "finance", label: "理財工具" },
   { id: "fitness", label: "運動地圖" },
@@ -140,6 +148,24 @@ export const PORTAL_APPS: PortalApp[] = [
       { lead: "多維篩選", detail: "語言、類型、主題標籤秒查" },
     ],
     tags: ["知識管理", "靜態網站", "搜尋篩選"],
+  },
+  {
+    id: "lets-order",
+    index: "05",
+    name: "lets-order",
+    title: "lets-order｜社區吧檯三端點餐與點數系統",
+    status: "coming-soon",
+    icon: "order",
+    categoryId: "business",
+    category: "商務系統",
+    summary:
+      "專為社區打造的現代化三端點餐與點數管理系統，整合住戶即時點餐與預估出餐、餐廳 KDS 三欄接單看板，以及物業月結點數對帳後台，全面取代傳統老舊點餐系統。",
+    previewImage: "previews/lets-order.webp",
+    highlights: [
+      { lead: "三端整合", detail: "住戶點餐・餐廳 KDS・物業後台" },
+      { lead: "即時同步", detail: "四階段進度與點數月結對帳" },
+    ],
+    tags: ["Next.js 16", "Supabase", "即時系統"],
   },
 ];
 
