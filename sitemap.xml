@@ -1,9 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://allenyummy.github.io/whoami/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://allenyummy.github.io/whoami/og-image.png</image:loc>
+      <image:title>Let&#39;s Studio — 用 AI 把你的想法變成真正上線的產品</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://allenyummy.github.io/whoami/previews/lets-xiangqi.webp</image:loc>
+      <image:title>lets-xiangqi｜面對面台灣象棋 Web App</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://allenyummy.github.io/whoami/previews/lets-stock.webp</image:loc>
+      <image:title>lets-stock｜家庭共享持股帳本與回測日曆</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://allenyummy.github.io/whoami/previews/lets-zone.webp</image:loc>
+      <image:title>lets-zone｜世界迷霧足跡與地點回憶地圖</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://allenyummy.github.io/whoami/previews/startup-notes.webp</image:loc>
+      <image:title>startup-notes｜中英文創業影片與 Podcast 精華庫</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://allenyummy.github.io/whoami/previews/lets-order.webp</image:loc>
+      <image:title>lets-order｜社區吧檯三端點餐與點數系統</image:title>
+    </image:image>
   </url>
 </urlset>

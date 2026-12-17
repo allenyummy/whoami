@@ -1,6 +1,6 @@
 # Let's Studio — 訂閱制 AI 產品開發工作室
 
-> 用 AI 把你的想法變成真正上線的產品。Let's Studio（主理人 Yulun）是台灣的訂閱制 AI 產品開發工作室，透過自建的 AI 設計與開發工作流，協助創辦人與個人經營者快速打造並持續迭代 Web App 與數位工具。
+> Let's Studio 是位於台灣的訂閱制 AI 產品開發工作室，由開發者 Yulun 主理，透過自建的 AI 設計與開發工作流，以固定月費協助創辦人與個人經營者把想法快速做成真正上線的 Web App，並依真實使用者回饋持續迭代。
 
 - Website: https://allenyummy.github.io/whoami/
 - GitHub: https://github.com/allenyummy
@@ -11,24 +11,45 @@
 ## 訂閱合作方案
 
 ### 1. MVP 體驗衝刺 — NT$18,000 / 2 週（單次）
-- 適合對象：想先驗證點子、或第一次合作想先看到實際成果的創辦人。
-- 內容：聚焦 1 個核心功能或單頁 Web App，含介面設計、前後端開發、公開部署上線與完整原始碼交付；滿意後可直接銜接月訂閱持續迭代。
+- 適合想先驗證點子、或第一次合作想先看到實際成果的創辦人。
+- 內容：聚焦 1 個核心功能或單頁 Web App；含介面設計、前後端開發與公開部署上線；交付完整原始碼與可實際操作的線上連結；合作滿意後可直接銜接月訂閱持續迭代。
 
-### 2. 產品訂閱 Pro（推薦主力）— NT$38,000 / 月
-- 適合對象：從 0 到 1 打造產品或內部工具，並依真實用戶回饋持續優化的創辦人與個人經營者。
-- 內容：無限需求排隊、同時專注推進 1 項核心任務；每 2–3 個工作天交付可點擊測試的線上進度；涵蓋 UI 設計、前後端開發、部署與日常維運；無長期綁約，可隨時暫停保留天數或取消。
-- 備註：為確保交付品質，每月限收 2 組訂閱名額。網域、雲端主機與 AI API 用量由客戶帳號實支實付。
+### 2. 產品訂閱 Pro（推薦主力） — NT$38,000 / 月
+- 適合從 0 到 1 打造產品或內部工具，並依真實用戶回饋持續優化。
+- 內容：無限需求排隊，同時專注推進 1 項核心任務；每 2–3 個工作天交付可點擊測試的線上進度；涵蓋 UI 設計、前後端開發、部署與日常維運；無長期綁約，可隨時暫停保留天數或取消。
+
+備註：為確保交付品質，每月限收 2 組訂閱名額。網域、雲端主機與 AI API 用量皆由你的帳號實支實付。
 
 ## 已公開上線作品
 
-- [lets-xiangqi｜面對面台灣象棋 Web App](https://allenyummy.github.io/lets-xiangqi/): 免下載、免註冊的雙人同桌象棋 Web App，支援紅黑雙方視角自動翻轉與內建規則提示。
-- [lets-stock｜家庭共享持股帳本與回測日曆](https://lets-stock.vercel.app): 「兩個人的帳，記在同一本日曆上。」整合 Google 一鍵登入、家庭共享日曆與「如果當初買了 0050」時光機回測。
-- [lets-zone｜世界迷霧足跡與地點回憶地圖](https://lets-zone-nine.vercel.app): 「凡走過，必留下痕跡。」街道級 25 公尺世界迷霧刮開、地點拍照留字回憶，並內建住家 200 公尺自動隱私保護圈。
-- [startup-notes｜中英文創業影片與 Podcast 精華庫](https://allenyummy.github.io/startup-notes/): 收錄 16 篇中英文創業訪談與 Podcast 重點筆記，支援關鍵字搜尋、語言、類型與主題標籤多維篩選。
-- **lets-order｜社區吧檯三端點餐與點數系統（即將上線）**: 專為社區打造的現代化三端系統（Next.js 16 + Supabase），整合住戶即時點餐與動態出餐預估、餐廳 KDS 三欄接單看板，以及物業月結點數對帳後台。
+- [lets-xiangqi｜面對面台灣象棋 Web App](https://allenyummy.github.io/lets-xiangqi/): 不用下載 App、不用註冊帳號，把手機或平板平放桌上就能立刻面對面開局。專為雙人同桌設計的雙向視角與內建規則提示，讓新手也能輕鬆享受象棋對弈。
+- [lets-stock｜家庭共享持股帳本與回測日曆](https://lets-stock.vercel.app): 「兩個人的帳，記在同一本日曆上。」專為家庭設計的私人持股記帳工具，整合 Google 一鍵登入、範例家庭預覽，以及「如果當初買了 0050」時光機回測功能。
+- [lets-zone｜世界迷霧足跡與地點回憶地圖](https://lets-zone-nine.vercel.app): 「凡走過，必留下痕跡。」把日常散步與跑步變成街道級世界迷霧探索，以半徑 25 公尺精準刮開真實街道，隨手拍照留字，並內建住家 200 公尺自動隱私防護圈。
+- [startup-notes｜中英文創業影片與 Podcast 精華庫](https://allenyummy.github.io/startup-notes/): 把優質的創業訪談、YC 課程與 Podcast 濃縮成可帶走的結構化筆記。支援關鍵字即時搜尋、中英語言、內容類型與主題標籤多維篩選，快速吸收點子驗證與團隊經驗。
+- **lets-order｜社區吧檯三端點餐與點數系統（即將上線）**: 專為社區打造的現代化三端點餐與點數管理系統，整合住戶即時點餐與預估出餐、餐廳 KDS 三欄接單看板，以及物業月結點數對帳後台，全面取代傳統老舊點餐系統。
 
 ## 常見問題
 
-- **訂閱制 AI 開發和傳統外包有什麼不同？** 傳統外包常需漫長報價與高額頭期款，改需求需重新估價；訂閱制 AI 開發將需求拆為 2–3 天可上線驗證的小里程碑，以固定月費持續推進產品。
-- **可以隨時暫停或取消嗎？** 可以，無長期合約，暫停後剩餘天數會完整保留供下一輪迭代使用。
-- **費用包含主機或 AI API 嗎？** 不包含，網域、雲端主機與 AI API 綁定客戶帳號實支實付，並交付完整原始碼。
+- **訂閱制 AI 開發和傳統軟體外包有什麼不同？** 傳統外包通常需要漫長的規格報價、高額頭期款，每次調整需求都要重新估價。訂閱制 AI 開發將需求拆分成 2–3 個工作天就能上線驗證的小里程碑，讓你用固定月費持續推進產品，隨市場回饋快速調整方向。
+- **「無限需求排隊，同時進行 1 項任務」是什麼意思？** 你可以把所有想做的新功能、介面優化或 Bug 修正都放進需求清單中排隊。我會依照你排定的優先順序，一次專注把 1 項任務做到可上線交付，完成後立刻接續下一項，確保品質與交付節奏穩定。
+- **訂閱後如果暫時沒有新需求，可以暫停或取消嗎？** 可以，不綁長期合約。例如你這期用了 15 天完成第一版 MVP，想先花時間推廣與收集使用者回饋，可以隨時通知暫停，剩餘的 15 天會完整保留，等你準備好下一輪迭代時再繼續使用。
+- **費用是否包含網域、雲端主機或 AI API 的花費？** 不包含。為了讓你的產品資產完全掌握在自己手上，網域、雲端主機（如 Vercel、Supabase）與 LLM API 用量都會直接綁定在你的帳號下實支實付，交付時也會附上完整原始碼。
+- **我不懂技術、沒有完整的設計稿或規格書，也可以合作嗎？** 完全可以。你只需要用文字、語音整理、手繪草圖或參考網站說明你想解決的問題，我會先協助你收斂成最小可行範圍（MVP），再直接用可操作的線上原型來對齊細節。
+
+## In English
+
+Let's Studio is a Taiwan-based, subscription AI product development studio run by developer Yulun. Using an in-house AI-assisted design and engineering workflow, the studio turns founders' and solo operators' ideas into live web apps for a fixed monthly fee, then keeps iterating on real user feedback.
+
+- MVP 體驗衝刺 (MVP sprint): NT$18,000, one-off, 2 weeks — one core feature or single-page web app, designed, built, deployed, with full source code.
+- 產品訂閱 Pro (Pro subscription): NT$38,000 per month — unlimited request queue, one task in progress at a time, a live update every 2–3 business days, pause or cancel anytime. Limited to 2 clients per month.
+
+Live work:
+- lets-xiangqi (https://allenyummy.github.io/lets-xiangqi/): A no-install, no-signup Xiangqi (Chinese chess) web app for two players sharing one device face to face, with a flipped view for each side and built-in rule hints.
+- lets-stock (https://lets-stock.vercel.app): A private family stock-holding ledger on a shared calendar, with Google sign-in and a "what if I had bought 0050" backtesting time machine.
+- lets-zone (https://lets-zone-nine.vercel.app): A street-level (25 m) fog-of-war world map that turns walks and runs into exploration, with geotagged photo notes and an automatic 200 m privacy zone around home.
+- startup-notes (https://allenyummy.github.io/startup-notes/): A searchable library of 16 structured notes from Chinese and English startup talks, YC lectures and podcasts, filterable by language, format and topic.
+- lets-order: A three-sided ordering and points system for community bars (coming soon): resident ordering, a restaurant KDS board and a property-management monthly settlement back office.
+
+## Optional
+
+- [llms-full.txt](https://allenyummy.github.io/whoami/llms-full.txt): 完整版，含合作流程、作品重點與技術標籤。
