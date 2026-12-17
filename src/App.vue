@@ -7,13 +7,11 @@
         <div class="wrap hero__inner">
           <div class="hero__text">
             <h1 class="hero__title">
-              用 AI 把你的想法<br />變成真正上線的產品
+              <template v-for="(line, i) in copy.heroTitleLines" :key="line"
+                ><br v-if="i > 0" />{{ line }}</template
+              >
             </h1>
-            <p class="hero__lead">
-              我不靠空泛的簡報提案，直接用已經上線運作的作品說話。以訂閱制方式把我的
-              AI
-              設計與開發工作流產品化——你專注在點子與商業方向，我負責把功能穩定交付到真實使用者手上。
-            </p>
+            <p class="hero__lead">{{ copy.heroLead }}</p>
 
             <div class="hero__actions">
               <a href="#cases" class="btn btn--primary">
@@ -44,10 +42,7 @@
                       <strong>{{ app.name }}</strong>
                       <small>{{ app.category }}</small>
                     </span>
-                    <span
-                      v-if="app.status === 'coming-soon'"
-                      class="pv__soon"
-                    >
+                    <span v-if="app.status === 'coming-soon'" class="pv__soon">
                       即將上線
                     </span>
                     <span v-else class="pv__go" aria-hidden="true">
@@ -64,10 +59,8 @@
       <section id="cases" class="cases-section" aria-label="實作案例">
         <div class="wrap">
           <div class="section-head">
-            <h2 class="section-title">實作案例</h2>
-            <p class="section-desc">
-              每個作品都從真實生活或工作痛點出發，完整設計並公開部署，點擊卡片即可直接開啟體驗。
-            </p>
+            <h2 class="section-title">{{ copy.casesTitle }}</h2>
+            <p class="section-desc">{{ copy.casesDesc }}</p>
           </div>
 
           <div class="filters">
@@ -110,7 +103,8 @@
               <span class="next-card__idx">NEXT</span>
               <h3 class="next-card__title">下一個上線作品，可能是你的想法</h3>
               <p class="next-card__desc">
-                有想驗證的 MVP、內部工具或客製 Web App？看看訂閱方案，2 週就能看到實際成果。
+                有想驗證的 MVP、內部工具或客製 Web App？看看訂閱方案，2
+                週就能看到實際成果。
               </p>
               <span class="next-card__cta">
                 <span>查看方案與價格</span>
@@ -124,10 +118,8 @@
       <section id="workflow" class="workflow-section" aria-label="訂閱合作流程">
         <div class="wrap">
           <div class="section-head">
-            <h2 class="section-title">訂閱制 AI 開發，怎麼合作？</h2>
-            <p class="section-desc">
-              適合想快速驗證點子、打造專屬工具或持續迭代產品，卻不想自建龐大開發團隊的創辦人與個人經營者。
-            </p>
+            <h2 class="section-title">{{ copy.workflowTitle }}</h2>
+            <p class="section-desc">{{ copy.workflowDesc }}</p>
           </div>
 
           <ol class="workflow-grid">
@@ -147,10 +139,8 @@
       <section id="pricing" class="pricing-section" aria-label="方案與價格">
         <div class="wrap">
           <div class="section-head">
-            <h2 class="section-title">方案與價格</h2>
-            <p class="section-desc">
-              兩種透明簡單的合作方式，不綁長約；你可以先用 2 週衝刺驗證點子，再視需求轉為彈性月訂閱。
-            </p>
+            <h2 class="section-title">{{ copy.pricingTitle }}</h2>
+            <p class="section-desc">{{ copy.pricingDesc }}</p>
           </div>
 
           <div class="pricing-grid">
@@ -197,19 +187,15 @@
             </article>
           </div>
 
-          <p class="pricing-note">
-            為確保交付品質，每月限收 2 組訂閱名額。網域、雲端主機與 AI API 用量皆由你的帳號實支實付。
-          </p>
+          <p class="pricing-note">{{ copy.pricingNote }}</p>
         </div>
       </section>
 
       <section id="faq" class="faq-section" aria-label="常見問題">
         <div class="wrap">
           <div class="section-head">
-            <h2 class="section-title">常見問題</h2>
-            <p class="section-desc">
-              關於訂閱制 AI 開發的運作方式、暫停規則與程式碼歸屬，這裡整理了最常被問到的細節。
-            </p>
+            <h2 class="section-title">{{ copy.faqTitle }}</h2>
+            <p class="section-desc">{{ copy.faqDesc }}</p>
           </div>
 
           <div class="faq-list">
@@ -258,6 +244,7 @@ import {
   SOCIAL_LINKS,
   WORKFLOW_STEPS,
 } from "./data/apps";
+import { PAGE_COPY } from "./data/site";
 import type { AppCategoryId } from "./data/apps";
 
 export default defineComponent({
@@ -282,6 +269,7 @@ export default defineComponent({
     });
 
     return {
+      copy: PAGE_COPY,
       apps: PORTAL_APPS,
       categories: APP_CATEGORIES,
       workflowSteps: WORKFLOW_STEPS,

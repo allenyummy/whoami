@@ -1,3 +1,5 @@
+import { SITE } from "./site";
+
 export type AppIconId =
   | "xiangqi"
   | "stock"
@@ -6,7 +8,12 @@ export type AppIconId =
   | "order"
   | "default";
 
-export type AppCategoryId = "game" | "finance" | "fitness" | "notes" | "business";
+export type AppCategoryId =
+  | "game"
+  | "finance"
+  | "fitness"
+  | "notes"
+  | "business";
 
 export interface AppCategory {
   id: AppCategoryId;
@@ -32,6 +39,24 @@ export interface PortalApp {
   previewImage: string;
   highlights: AppHighlight[];
   tags: string[];
+  /** One-line English description, used for llms.txt and English AI queries. */
+  summaryEn: string;
+  /**
+   * Optional long-form case study. When present, a standalone page is
+   * generated at `cases/<id>/` at build time (see seo/generate.ts).
+   */
+  caseStudy?: CaseStudy;
+}
+
+export interface CaseStudy {
+  /** 想解決的問題：誰、在什麼情境、遇到什麼痛點 */
+  problem: string;
+  /** 做法：關鍵設計與功能決策 */
+  approach: string[];
+  /** 技術選擇與原因 */
+  stack: string[];
+  /** 成果：上線後的使用情況、數字或回饋 */
+  outcome: string[];
 }
 
 export interface SocialLink {
@@ -51,6 +76,9 @@ export interface PricingPlan {
   name: string;
   badge?: string;
   price: string;
+  /** Numeric price in TWD, used for structured data. */
+  amount: number;
+  billing: "one-time" | "monthly";
   period: string;
   description: string;
   features: string[];
@@ -94,6 +122,8 @@ export const PORTAL_APPS: PortalApp[] = [
       { lead: "即開即玩", detail: "零安裝、內建規則引導" },
     ],
     tags: ["Web App", "互動介面", "跨裝置"],
+    summaryEn:
+      "A no-install, no-signup Xiangqi (Chinese chess) web app for two players sharing one device face to face, with a flipped view for each side and built-in rule hints.",
   },
   {
     id: "lets-stock",
@@ -112,6 +142,8 @@ export const PORTAL_APPS: PortalApp[] = [
       { lead: "0050 時光機", detail: "內建投資回測與範例體驗" },
     ],
     tags: ["全端開發", "Google OAuth", "資料視覺化"],
+    summaryEn:
+      'A private family stock-holding ledger on a shared calendar, with Google sign-in and a "what if I had bought 0050" backtesting time machine.',
   },
   {
     id: "lets-zone",
@@ -130,6 +162,8 @@ export const PORTAL_APPS: PortalApp[] = [
       { lead: "200m 隱私圈", detail: "住家周邊自動模糊保護" },
     ],
     tags: ["地圖應用", "GPS 定位", "雲端同步"],
+    summaryEn:
+      "A street-level (25 m) fog-of-war world map that turns walks and runs into exploration, with geotagged photo notes and an automatic 200 m privacy zone around home.",
   },
   {
     id: "startup-notes",
@@ -148,6 +182,8 @@ export const PORTAL_APPS: PortalApp[] = [
       { lead: "多維篩選", detail: "語言、類型、主題標籤秒查" },
     ],
     tags: ["知識管理", "靜態網站", "搜尋篩選"],
+    summaryEn:
+      "A searchable library of 16 structured notes from Chinese and English startup talks, YC lectures and podcasts, filterable by language, format and topic.",
   },
   {
     id: "lets-order",
@@ -166,6 +202,8 @@ export const PORTAL_APPS: PortalApp[] = [
       { lead: "即時同步", detail: "四階段進度與點數月結對帳" },
     ],
     tags: ["Next.js 16", "Supabase", "即時系統"],
+    summaryEn:
+      "A three-sided ordering and points system for community bars (coming soon): resident ordering, a restaurant KDS board and a property-management monthly settlement back office.",
   },
 ];
 
@@ -195,6 +233,8 @@ export const PRICING_PLANS: PricingPlan[] = [
     id: "mvp-sprint",
     name: "MVP 體驗衝刺",
     price: "NT$18,000",
+    amount: 18000,
+    billing: "one-time",
     period: "/ 2 週（單次）",
     description: "適合想先驗證點子、或第一次合作想先看到實際成果的創辦人。",
     features: [
@@ -212,9 +252,10 @@ export const PRICING_PLANS: PricingPlan[] = [
     name: "產品訂閱 Pro",
     badge: "推薦主力",
     price: "NT$38,000",
+    amount: 38000,
+    billing: "monthly",
     period: "/ 月",
-    description:
-      "適合從 0 到 1 打造產品或內部工具，並依真實用戶回饋持續優化。",
+    description: "適合從 0 到 1 打造產品或內部工具，並依真實用戶回饋持續優化。",
     features: [
       "無限需求排隊，同時專注推進 1 項核心任務",
       "每 2–3 個工作天交付可點擊測試的線上進度",
@@ -265,7 +306,7 @@ export const PROFILE = {
   bioZh:
     "熱愛閱讀與動手打造產品的開發者。透過自建的 AI 開發工作流，協助創辦人與個人經營者把想法高效率轉化為真正上線運作的數位產品。",
   avatarFile: "PhotoSticker.svg",
-  homeUrl: "https://allenyummy.github.io/whoami/",
+  homeUrl: SITE.url,
   contactUrl:
     "https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=chiangyulun0914@gmail.com&su=%E8%A8%82%E9%96%B1%E5%88%B6%20AI%20%E9%96%8B%E7%99%BC%E5%90%88%E4%BD%9C%E6%B4%BD%E8%A9%A2",
 };
