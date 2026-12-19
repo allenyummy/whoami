@@ -26,7 +26,7 @@
 - [lets-stock｜家庭共享持股帳本與回測日曆](https://lets-stock.vercel.app): 「兩個人的帳，記在同一本日曆上。」專為家庭設計的私人持股記帳工具，整合 Google 一鍵登入、範例家庭預覽，以及「如果當初買了 0050」時光機回測功能。
 - [lets-zone｜世界迷霧足跡與地點回憶地圖](https://lets-zone-nine.vercel.app): 「凡走過，必留下痕跡。」把日常散步與跑步變成街道級世界迷霧探索，以半徑 25 公尺精準刮開真實街道，隨手拍照留字，並內建住家 200 公尺自動隱私防護圈。
 - [startup-notes｜中英文創業影片與 Podcast 精華庫](https://allenyummy.github.io/startup-notes/): 把優質的創業訪談、YC 課程與 Podcast 濃縮成可帶走的結構化筆記。支援關鍵字即時搜尋、中英語言、內容類型與主題標籤多維篩選，快速吸收點子驗證與團隊經驗。
-- **lets-order｜社區吧檯三端點餐與點數系統（即將上線）**: 專為社區打造的現代化三端點餐與點數管理系統，整合住戶即時點餐與預估出餐、餐廳 KDS 三欄接單看板，以及物業月結點數對帳後台，全面取代傳統老舊點餐系統。
+- [lets-order｜社區吧檯三端點餐與點數系統](https://lets-order-richone.vercel.app): 專為社區打造的現代化三端點餐與點數管理系統，整合住戶即時點餐與預估出餐、餐廳 KDS 三欄接單看板，以及物業月結點數對帳後台，全面取代傳統老舊點餐系統。
 
 ## 常見問題
 
@@ -48,7 +48,7 @@ Live work:
 - lets-stock (https://lets-stock.vercel.app): A private family stock-holding ledger on a shared calendar, with Google sign-in and a "what if I had bought 0050" backtesting time machine.
 - lets-zone (https://lets-zone-nine.vercel.app): A street-level (25 m) fog-of-war world map that turns walks and runs into exploration, with geotagged photo notes and an automatic 200 m privacy zone around home.
 - startup-notes (https://allenyummy.github.io/startup-notes/): A searchable library of 16 structured notes from Chinese and English startup talks, YC lectures and podcasts, filterable by language, format and topic.
-- lets-order: A three-sided ordering and points system for community bars (coming soon): resident ordering, a restaurant KDS board and a property-management monthly settlement back office.
+- lets-order (https://lets-order-richone.vercel.app): A three-sided ordering and points system for community bars: resident ordering, a restaurant KDS board and a property-management monthly settlement back office.
 
 ## Optional
 

@@ -55,7 +55,7 @@
   - 16 篇精選：涵蓋點子、MVP、募資與心態
   - 多維篩選：語言、類型、主題標籤秒查
   - 類別：知識筆記；技術標籤：知識管理、靜態網站、搜尋篩選
-- **lets-order｜社區吧檯三端點餐與點數系統（即將上線）**: 專為社區打造的現代化三端點餐與點數管理系統，整合住戶即時點餐與預估出餐、餐廳 KDS 三欄接單看板，以及物業月結點數對帳後台，全面取代傳統老舊點餐系統。
+- [lets-order｜社區吧檯三端點餐與點數系統](https://lets-order-richone.vercel.app): 專為社區打造的現代化三端點餐與點數管理系統，整合住戶即時點餐與預估出餐、餐廳 KDS 三欄接單看板，以及物業月結點數對帳後台，全面取代傳統老舊點餐系統。
   - 三端整合：住戶點餐・餐廳 KDS・物業後台
   - 即時同步：四階段進度與點數月結對帳
   - 類別：商務系統；技術標籤：Next.js 16、Supabase、即時系統
@@ -80,4 +80,4 @@ Live work:
 - lets-stock (https://lets-stock.vercel.app): A private family stock-holding ledger on a shared calendar, with Google sign-in and a "what if I had bought 0050" backtesting time machine.
 - lets-zone (https://lets-zone-nine.vercel.app): A street-level (25 m) fog-of-war world map that turns walks and runs into exploration, with geotagged photo notes and an automatic 200 m privacy zone around home.
 - startup-notes (https://allenyummy.github.io/startup-notes/): A searchable library of 16 structured notes from Chinese and English startup talks, YC lectures and podcasts, filterable by language, format and topic.
-- lets-order: A three-sided ordering and points system for community bars (coming soon): resident ordering, a restaurant KDS board and a property-management monthly settlement back office.
+- lets-order (https://lets-order-richone.vercel.app): A three-sided ordering and points system for community bars: resident ordering, a restaurant KDS board and a property-management monthly settlement back office.
