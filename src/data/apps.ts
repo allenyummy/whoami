@@ -190,7 +190,7 @@ export const PORTAL_APPS: PortalApp[] = [
     index: "05",
     name: "lets-order",
     title: "lets-order｜社區吧檯三端點餐與點數系統",
-    status: "coming-soon",
+    url: "https://lets-order-richone.vercel.app",
     icon: "order",
     categoryId: "business",
     category: "商務系統",
@@ -203,7 +203,7 @@ export const PORTAL_APPS: PortalApp[] = [
     ],
     tags: ["Next.js 16", "Supabase", "即時系統"],
     summaryEn:
-      "A three-sided ordering and points system for community bars (coming soon): resident ordering, a restaurant KDS board and a property-management monthly settlement back office.",
+      "A three-sided ordering and points system for community bars: resident ordering, a restaurant KDS board and a property-management monthly settlement back office.",
   },
 ];
 

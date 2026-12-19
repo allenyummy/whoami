@@ -15,7 +15,7 @@ export const SITE = {
   language: "zh-Hant-TW",
   title: "Let's Studio｜訂閱制 AI 產品開發工作室 — 用 AI 把想法變成上線的產品",
   description:
-    "Let's Studio（由 Yulun 主理）是訂閱制 AI 產品開發工作室：直接展示 lets-xiangqi、lets-stock、lets-zone、startup-notes 等已上線產品，提供 2 週 MVP 體驗衝刺（NT$18,000）與產品訂閱 Pro（NT$38,000/月），無綁約可隨時暫停。",
+    "Let's Studio（由 Yulun 主理）是訂閱制 AI 產品開發工作室：直接展示 lets-xiangqi、lets-stock、lets-zone、startup-notes、lets-order 等已上線產品，提供 2 週 MVP 體驗衝刺（NT$18,000）與產品訂閱 Pro（NT$38,000/月），無綁約可隨時暫停。",
   /** Answer-first definition sentence — the line AI answers are most likely to quote. */
   definition:
     "Let's Studio 是位於台灣的訂閱制 AI 產品開發工作室，由開發者 Yulun 主理，透過自建的 AI 設計與開發工作流，以固定月費協助創辦人與個人經營者把想法快速做成真正上線的 Web App，並依真實使用者回饋持續迭代。",
